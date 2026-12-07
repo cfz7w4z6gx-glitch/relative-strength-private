@@ -3,7 +3,7 @@ name: RS Screener
 on:
   workflow_dispatch:        # manueller Trigger zum Testen
   schedule:
-    - cron: "17 5 * * 2-6"     # täglich 6:00 UTC – anpassen nach Bedarf
+    - cron: "0 20 * * 1-5"     # täglich 6:00 UTC – anpassen nach Bedarf
 
 jobs:
   build:
