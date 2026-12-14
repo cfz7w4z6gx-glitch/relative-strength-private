@@ -1,0 +1,773 @@
+Ticker,Name,Percentile,Pct1MAgo,Pct3MAgo,Sector,Industry,MarketCap_B,AvgDollarVol50_M,Close,PriceDate,PctVsSMA50,PctVsSMA200,SMA200Slope20d_Pct,PctFrom52wHigh,ForwardPE,EPSCY,EPSNY,EPSGrowthCY_Pct,EPSGrowthNY_Pct,EPSRevCY_30d_Pct,EPSRevCY_90d_Pct,EPSRevNY_30d_Pct,EPSRevNY_90d_Pct,Up30d,Down30d,Analysts,Status
+KOD,,99,99,95,Healthcare,Biotechnology,,102.1,118.65,2026-12-11,16.88,119.01,19.08,-2.03,,,,,,,,,,,,,keine Schätzungen
+MRNA,,99,99,99,Healthcare,Biotechnology,,3019.6,235.11,2026-12-11,4.08,106.2,19.35,-12.6,,,,,,,,,,,,,keine Schätzungen
+SLGL,,99,43,86,Healthcare,Biotechnology,,19.6,206.0,2026-12-11,117.23,156.54,8.51,-22.26,,,,,,,,,,,,,keine Schätzungen
+SLS,,99,99,99,Healthcare,Biotechnology,,159.2,16.56,2026-12-11,34.33,67.66,12.72,-13.52,,,,,,,,,,,,,keine Schätzungen
+CNEY,,99,11,8,Basic Materials,Specialty Chemicals,,16.4,2.23,2026-12-11,321.31,238.7,-5.91,0.0,,,,,,,,,,,,,keine Schätzungen
+RCEL,,99,99,99,Healthcare,Medical Devices,,9.0,17.07,2026-12-11,10.34,105.46,16.94,-3.29,,,,,,,,,,,,,keine Schätzungen
+AGL,,99,99,99,Healthcare,Medical Care Facilities,,21.3,105.4,2026-12-11,11.53,36.85,12.16,-18.82,,,,,,,,,,,,,keine Schätzungen
+CDNA,,99,99,99,Healthcare,Diagnostics & Research,,97.1,81.17,2026-12-11,8.28,91.67,16.27,-8.25,,,,,,,,,,,,,keine Schätzungen
+CAN,,99,5,6,Technology,Computer Hardware,,1.8,1.21,2026-12-11,221.75,215.99,0.17,-52.56,,,,,,,,,,,,,keine Schätzungen
+DHY,,99,99,99,Financial Services,Asset Management,,0.9,16.15,2026-12-11,-0.53,-3.03,-1.1,-13.32,,,,,,,,,,,,,keine Schätzungen
+XERS,,99,99,76,Healthcare,Biotechnology,,41.5,18.2,2026-12-11,30.28,105.13,13.99,-3.91,,,,,,,,,,,,,keine Schätzungen
+ULBI,,99,99,20,Industrials,Electrical Equipment & Parts,,2.5,15.36,2026-12-11,25.31,96.25,13.68,-2.72,,,,,,,,,,,,,keine Schätzungen
+SKIN,,99,99,99,Consumer Defensive,Household & Personal Products,,0.9,13.41,2026-12-11,6.74,-10.75,-5.89,-57.02,,,,,,,,,,,,,keine Schätzungen
+ATER,,99,93,13,Technology,Consumer Electronics,,0.3,1.94,2026-12-11,102.62,127.89,9.13,0.0,,,,,,,,,,,,,keine Schätzungen
+REPL,,99,99,94,Healthcare,Biotechnology,,51.5,24.04,2026-12-11,29.9,109.96,15.43,-10.63,,,,,,,,,,,,,keine Schätzungen
+TOPS,,99,99,1,Industrials,Marine Shipping,,0.3,2.77,2026-12-11,78.5,66.67,-11.9,-53.91,,,,,,,,,,,,,keine Schätzungen
+CPIX,,99,98,99,Healthcare,Drug Manufacturers—Specialty & Generic,,1.0,8.14,2026-12-11,21.54,53.06,8.8,-9.25,,,,,,,,,,,,,keine Schätzungen
+SLN,,99,99,98,Healthcare,Biotechnology,,56.1,19.86,2026-12-11,13.04,77.14,15.55,-0.8,,,,,,,,,,,,,keine Schätzungen
+XNCR,,99,99,98,Healthcare,Biotechnology,,49.3,37.91,2026-12-11,17.05,84.13,14.5,-11.59,,,,,,,,,,,,,keine Schätzungen
+ATEX,,99,99,98,Communication Services,Telecom Services,,26.5,103.18,2026-12-11,20.5,39.66,9.07,-10.33,,,,,,,,,,,,,keine Schätzungen
+ETON,,99,99,99,Healthcare,Biotechnology,,37.5,61.85,2026-12-11,6.47,45.84,12.75,-14.29,,,,,,,,,,,,,keine Schätzungen
+ABSI,,99,99,99,Healthcare,Biotechnology,,42.6,10.53,2026-12-11,8.51,40.95,9.8,-12.98,,,,,,,,,,,,,keine Schätzungen
+TLS,,99,97,19,Technology,Information Technology Services,,8.0,10.02,2026-12-11,54.92,102.85,8.58,0.0,,,,,,,,,,,,,keine Schätzungen
+FOSL,,99,99,91,Consumer Cyclical,Luxury Goods,,9.8,9.81,2026-12-11,25.62,78.69,9.51,-1.6,,,,,,,,,,,,,keine Schätzungen
+SGHT,,99,97,95,Healthcare,Medical Devices,,4.5,13.09,2026-12-11,28.99,93.89,9.55,0.0,,,,,,,,,,,,,keine Schätzungen
+TXG,,99,99,99,Healthcare,Health Information Services,,221.8,59.96,2026-12-11,-10.19,29.52,9.2,-38.65,,,,,,,,,,,,,keine Schätzungen
+PAYS,,99,96,99,Industrials,Specialty Business Services,,14.3,13.57,2026-12-11,3.22,42.85,9.1,-13.12,,,,,,,,,,,,,keine Schätzungen
+PRCH,,99,98,91,Technology,Software—Application,,36.1,23.39,2026-12-11,17.24,66.97,11.1,-2.01,,,,,,,,,,,,,keine Schätzungen
+LIND,,99,97,93,Consumer Cyclical,Travel Services,,62.6,40.37,2026-12-11,13.1,49.84,6.73,-0.47,,,,,,,,,,,,,keine Schätzungen
+VIA,,99,98,90,Utilities,Utilities—Regulated Electric,,32.2,40.9,2026-12-11,4.49,68.4,11.9,-15.04,,,,,,,,,,,,,keine Schätzungen
+EVC,,99,99,98,Communication Services,Broadcasting,,11.0,9.73,2026-12-11,22.52,28.0,9.18,-27.37,,,,,,,,,,,,,keine Schätzungen
+PUBM,,99,98,96,Technology,Software—Application,,14.0,22.76,2026-12-11,20.56,62.99,11.33,-1.68,,,,,,,,,,,,,keine Schätzungen
+GKOS,,99,98,91,Healthcare,Medical Instruments & Supplies,,338.8,255.85,2026-12-11,16.96,59.38,9.48,-5.29,,,,,,,,,,,,,keine Schätzungen
+TTEC,,99,95,2,Technology,Information Technology Services,,3.0,3.82,2026-12-11,62.36,68.7,3.83,-8.83,,,,,,,,,,,,,keine Schätzungen
+LIFE,,99,98,99,Healthcare,Biotechnology,,61.3,38.32,2026-12-11,3.66,48.02,,-13.34,,,,,,,,,,,,,keine Schätzungen
+GDYN,,99,98,78,Technology,Information Technology Services,,20.0,14.54,2026-12-11,25.37,84.54,9.79,-2.35,,,,,,,,,,,,,keine Schätzungen
+AMC,,99,98,89,Communication Services,Entertainment,,69.5,3.68,2026-12-11,18.65,64.15,9.09,-2.65,,,,,,,,,,,,,keine Schätzungen
+RSKD,,99,98,86,Technology,Software—Application,,21.4,10.06,2026-12-11,9.18,63.12,10.21,-8.21,,,,,,,,,,,,,keine Schätzungen
+CRCT,,99,98,77,Technology,Computer Hardware,,9.5,9.37,2026-12-11,20.6,72.56,9.27,-5.26,,,,,,,,,,,,,keine Schätzungen
+PLSE,,98,99,99,Healthcare,Medical Instruments & Supplies,,19.4,49.88,2026-12-11,-0.75,38.65,8.49,-14.25,,,,,,,,,,,,,keine Schätzungen
+CIX,,98,98,93,Industrials,Security & Protection Services,,0.8,52.08,2026-12-11,27.05,72.1,8.2,-1.27,,,,,,,,,,,,,keine Schätzungen
+ABCL,,98,99,99,Healthcare,Biotechnology,,40.8,10.52,2026-12-11,-11.41,31.63,11.02,-29.01,,,,,,,,,,,,,keine Schätzungen
+CBRL,,98,97,77,Consumer Cyclical,Restaurants,,58.2,67.65,2026-12-11,-0.34,40.64,9.29,-11.8,,,,,,,,,,,,,keine Schätzungen
+VRA,,98,99,91,Consumer Cyclical,Footwear & Accessories,,3.7,5.85,2026-12-11,-3.45,39.54,8.03,-27.33,,,,,,,,,,,,,keine Schätzungen
+BB,,98,97,94,Technology,Software—Infrastructure,,120.1,10.55,2026-12-11,16.03,37.19,8.51,-17.64,,,,,,,,,,,,,keine Schätzungen
+AEMD,,98,59,3,Healthcare,Medical Devices,,0.2,5.86,2026-12-11,6.36,-14.42,-7.22,-65.53,,,,,,,,,,,,,keine Schätzungen
+KNSA,,98,97,96,Healthcare,Biotechnology,,69.8,103.05,2026-12-11,12.39,51.01,9.07,-7.07,,,,,,,,,,,,,keine Schätzungen
+GMAB,,98,97,83,Healthcare,Biotechnology,,252.8,55.74,2026-12-11,13.29,64.34,7.84,-7.01,,,,,,,,,,,,,keine Schätzungen
+TENB,,98,95,90,Technology,Software—Infrastructure,,159.0,52.83,2026-12-11,17.41,62.65,9.24,-8.19,,,,,,,,,,,,,keine Schätzungen
+ENTX,,98,97,98,Healthcare,Biotechnology,,1.4,3.39,2026-12-11,9.55,55.95,9.9,-13.74,,,,,,,,,,,,,keine Schätzungen
+VNCE,,98,99,99,Consumer Cyclical,Apparel Manufacturing,,3.5,7.98,2026-12-11,-31.81,14.8,13.75,-41.62,,,,,,,,,,,,,keine Schätzungen
+BMBL,,98,99,15,Technology,Software—Application,,38.1,6.0,2026-12-11,8.61,59.62,8.5,-0.17,,,,,,,,,,,,,keine Schätzungen
+SGRY,,98,98,22,Healthcare,Medical Care Facilities,,91.7,25.76,2026-12-11,17.15,59.07,7.73,-4.45,,,,,,,,,,,,,keine Schätzungen
+ZIP,,98,97,67,Industrials,Staffing & Employment Services,,5.6,6.81,2026-12-11,32.0,76.61,12.0,0.0,,,,,,,,,,,,,keine Schätzungen
+TBI,,98,99,95,Industrials,Staffing & Employment Services,,3.2,10.86,2026-12-11,3.52,39.9,9.78,-14.35,,,,,,,,,,,,,keine Schätzungen
+DGICB,,98,95,71,Financial Services,Insurance—Property & Casualty,,0.1,34.47,2026-12-11,31.37,59.87,8.25,-3.12,,,,,,,,,,,,,keine Schätzungen
+ULCC,,98,95,68,Industrials,Airlines,,27.5,9.17,2026-12-11,31.93,57.78,5.14,0.0,,,,,,,,,,,,,keine Schätzungen
+MGNI,,98,98,92,Communication Services,Advertising Agencies,,65.7,31.15,2026-12-11,19.46,57.86,8.91,-0.03,,,,,,,,,,,,,keine Schätzungen
+ALEC,,98,91,40,Healthcare,Biotechnology,,10.0,3.21,2026-12-11,35.24,50.59,3.96,-2.43,,,,,,,,,,,,,keine Schätzungen
+OPRT,,98,99,92,Financial Services,Credit Services,,6.7,10.52,2026-12-11,2.23,48.97,8.85,-19.14,,,,,,,,,,,,,keine Schätzungen
+OSPN,,98,97,89,Technology,Software—Infrastructure,,15.6,24.8,2026-12-11,15.0,58.6,9.07,-5.16,,,,,,,,,,,,,keine Schätzungen
+RPD,,98,95,90,Technology,Software—Application,,27.6,17.2,2026-12-11,13.41,66.67,8.09,-11.11,,,,,,,,,,,,,keine Schätzungen
+S,,98,87,92,Technology,Software—Infrastructure,,325.8,31.07,2026-12-11,24.51,60.76,7.29,-7.75,,,,,,,,,,,,,keine Schätzungen
+IBEX,,98,97,80,Technology,Software—Application,,6.8,62.11,2026-12-11,21.47,66.25,7.65,0.0,,,,,,,,,,,,,keine Schätzungen
+APPN,,98,99,91,Technology,Softwareâ€”Infrastructure,,48.8,55.09,2026-12-11,10.87,67.46,9.89,-4.51,,,,,,,,,,,,,keine Schätzungen
+PANW,,98,90,96,Technology,Software—Infrastructure,,2778.8,439.82,2026-12-11,16.64,46.8,8.35,-6.64,,,,,,,,,,,,,keine Schätzungen
+ICCC,,98,89,90,Healthcare,Biotechnology,,0.2,13.73,2026-12-11,25.25,43.01,6.31,0.0,,,,,,,,,,,,,keine Schätzungen
+CODI,,98,92,94,Industrials,Conglomerates,,8.4,13.85,2026-12-11,15.74,29.53,6.35,-6.98,,,,,,,,,,,,,keine Schätzungen
+NNBR,,98,91,96,Industrials,Conglomerates,,9.5,3.38,2026-12-11,0.34,15.12,5.16,-25.06,,,,,,,,,,,,,keine Schätzungen
+DCBO,,98,96,70,Technology,Software—Application,,2.0,34.27,2026-12-11,19.21,63.75,7.8,-4.91,,,,,,,,,,,,,keine Schätzungen
+REED,,98,83,1,Consumer Defensive,Beverages—Non-Alcoholic,,0.6,2.45,2026-12-11,107.1,36.07,-2.17,-50.6,,,,,,,,,,,,,keine Schätzungen
+JRSH,,98,98,94,Consumer Cyclical,Apparel Manufacturing,,1.1,6.32,2026-12-11,-4.43,34.0,9.55,-19.28,,,,,,,,,,,,,keine Schätzungen
+QLYS,,98,91,92,Technology,Software—Infrastructure,,169.4,232.44,2026-12-11,13.64,57.76,7.29,-7.52,,,,,,,,,,,,,keine Schätzungen
+FENC,,98,74,83,Healthcare,Biotechnology,,3.3,15.14,2026-12-11,27.82,52.82,6.17,0.0,,,,,,,,,,,,,keine Schätzungen
+FIGS,,98,99,74,Consumer Cyclical,Apparel Manufacturing,,77.8,22.0,2026-12-11,8.95,46.96,7.72,-5.98,,,,,,,,,,,,,keine Schätzungen
+AEYE,,98,98,37,Technology,Softwareâ€”Application,,3.3,12.6,2026-12-11,15.7,61.28,7.09,-11.89,,,,,,,,,,,,,keine Schätzungen
+DCTH,,98,98,92,Healthcare,Medical Devices,,10.9,20.7,2026-12-11,19.29,51.25,8.13,-4.92,,,,,,,,,,,,,keine Schätzungen
+TANH,,97,96,1,Consumer Defensive,Household & Personal Products,,3.6,45.3,2026-12-11,76.39,92.59,-2.48,-16.11,,,,,,,,,,,,,keine Schätzungen
+OKTA,,97,98,97,Technology,Software—Infrastructure,,867.7,195.5,2026-12-11,-3.99,38.94,9.45,-15.79,,,,,,,,,,,,,keine Schätzungen
+ANF,,97,98,92,Consumer Cyclical,Apparel Retail,,205.3,178.66,2026-12-11,12.04,56.19,6.65,-6.64,,,,,,,,,,,,,keine Schätzungen
+WHLRP,,97,99,92,Real Estate,REIT—Retail,,0.2,10.85,2026-12-11,-7.4,23.56,6.5,-15.23,,,,,,,,,,,,,keine Schätzungen
+KIDS,,97,97,75,Healthcare,Medical Devices,,8.7,32.67,2026-12-11,12.32,49.86,7.88,-4.64,,,,,,,,,,,,,keine Schätzungen
+VRDN,,97,90,53,Healthcare,Biotechnology,,73.7,37.95,2026-12-11,34.73,71.32,2.7,-2.67,,,,,,,,,,,,,keine Schätzungen
+LFST,,97,97,96,Healthcare,Medical Care Facilities,,99.6,14.44,2026-12-11,7.55,39.48,7.39,-1.84,,,,,,,,,,,,,keine Schätzungen
+VCEL,,97,95,67,Healthcare,Biotechnology,,38.1,61.55,2026-12-11,21.35,47.71,6.02,-2.36,,,,,,,,,,,,,keine Schätzungen
+ADPT,,97,97,97,Healthcare,Biotechnology,,56.9,30.15,2026-12-11,7.95,41.15,6.62,-5.07,,,,,,,,,,,,,keine Schätzungen
+JAKK,,97,98,83,Consumer Cyclical,Leisure,,6.4,33.65,2026-12-11,6.06,35.61,6.48,-7.76,,,,,,,,,,,,,keine Schätzungen
+VAC,,97,97,89,Consumer Cyclical,Resorts & Casinos,,45.6,127.36,2026-12-11,13.98,35.69,6.65,0.0,,,,,,,,,,,,,keine Schätzungen
+KYMR,,97,94,94,Healthcare,Biotechnology,,235.6,153.05,2026-12-11,15.48,43.89,7.25,-14.36,,,,,,,,,,,,,keine Schätzungen
+CLDT,,97,98,91,Real Estate,REIT—Hotel & Motel,,7.8,15.7,2026-12-11,4.02,30.27,7.78,-4.27,,,,,,,,,,,,,keine Schätzungen
+AXGN,,97,95,93,Healthcare,Medical Devices,,83.9,61.94,2026-12-11,25.48,44.03,6.4,-3.6,,,,,,,,,,,,,keine Schätzungen
+LUNG,,97,97,85,Healthcare,Medical Devices,,2.2,2.83,2026-12-11,16.3,55.3,7.28,-17.25,,,,,,,,,,,,,keine Schätzungen
+U,,97,97,90,Technology,Software—Application,,509.2,52.69,2026-12-11,13.31,52.12,8.65,-2.7,,,,,,,,,,,,,keine Schätzungen
+TGTX,,97,97,92,Healthcare,Biotechnology,,118.5,64.7,2026-12-11,6.04,32.12,8.33,-8.2,,,,,,,,,,,,,keine Schätzungen
+CRL,,97,98,95,Healthcare,Diagnostics & Research,,358.4,326.71,2026-12-11,-1.71,34.41,7.04,-13.13,,,,,,,,,,,,,keine Schätzungen
+SILC,,97,76,98,Technology,Communication Equipment,,11.2,42.29,2026-12-11,10.63,11.61,3.39,-31.4,,,,,,,,,,,,,keine Schätzungen
+ATEN,,97,88,73,Technology,Software—Infrastructure,,40.9,37.98,2026-12-11,30.25,34.67,5.34,-5.57,,,,,,,,,,,,,keine Schätzungen
+BNED,,97,92,64,Consumer Cyclical,Specialty Retail,,2.9,15.85,2026-12-11,23.31,40.65,4.32,0.0,,,,,,,,,,,,,keine Schätzungen
+TWST,,97,99,99,Healthcare,Diagnostics & Research,,354.3,98.44,2026-12-11,-25.82,-0.66,6.68,-51.98,,,,,,,,,,,,,keine Schätzungen
+CYRX,,97,98,94,Industrials,Integrated Freight & Logistics,,17.7,18.83,2026-12-11,1.69,27.75,7.92,-9.21,,,,,,,,,,,,,keine Schätzungen
+GTN,,97,88,58,Communication Services,Broadcasting,,7.8,7.13,2026-12-11,32.32,51.55,4.2,-2.73,,,,,,,,,,,,,keine Schätzungen
+LILA,,97,96,95,Communication Services,Telecom Services,,3.4,10.16,2026-12-11,12.2,39.3,6.46,-2.21,,,,,,,,,,,,,keine Schätzungen
+BOX,,97,96,83,Technology,Software—Infrastructure,,117.2,45.91,2026-12-11,7.25,44.76,7.59,-8.42,,,,,,,,,,,,,keine Schätzungen
+IRWD,,97,86,95,Healthcare,Drug Manufacturers—Specialty & Generic,,13.4,5.85,2026-12-11,31.76,44.5,2.39,-4.88,,,,,,,,,,,,,keine Schätzungen
+LILAK,,97,96,95,Communication Services,Telecom Services,,15.5,10.13,2026-12-11,12.19,38.82,6.36,-2.69,,,,,,,,,,,,,keine Schätzungen
+AOUT,,97,99,96,Consumer Cyclical,Leisure,,3.5,16.34,2026-12-11,-8.75,26.77,7.81,-20.6,,,,,,,,,,,,,keine Schätzungen
+ARL,,97,96,52,Real Estate,Real Estateâ€”Development,,0.1,24.05,2026-12-11,29.5,46.84,1.12,0.0,,,,,,,,,,,,,keine Schätzungen
+AGEN,,97,96,98,Healthcare,Biotechnology,,5.3,6.81,2026-12-11,-0.16,24.92,7.08,-31.42,,,,,,,,,,,,,keine Schätzungen
+BIIB,,97,90,79,Healthcare,Drug Manufacturers—General,,342.5,301.84,2026-12-11,19.17,41.7,4.02,-2.08,,,,,,,,,,,,,keine Schätzungen
+RLAY,,97,97,98,Healthcare,Biotechnology,,51.0,19.3,2026-12-11,5.76,17.42,6.14,-6.99,,,,,,,,,,,,,keine Schätzungen
+KELYB,,97,97,95,Industrials,Staffing & Employment Services,,0.0,23.22,2026-12-11,-4.2,13.99,3.68,-37.86,,,,,,,,,,,,,keine Schätzungen
+PD,,97,97,92,Technology,Software—Application,,25.2,16.35,2026-12-11,1.29,46.68,7.59,-8.91,,,,,,,,,,,,,keine Schätzungen
+RNG,,97,98,98,Technology,Software—Application,,116.5,67.86,2026-12-11,-10.63,22.13,8.26,-21.24,,,,,,,,,,,,,keine Schätzungen
+MTW,,97,97,96,Industrials,Farm & Heavy Construction Machinery,,8.2,22.92,2026-12-11,-0.21,35.64,5.56,-6.75,,,,,,,,,,,,,keine Schätzungen
+RZLT,,97,26,66,Healthcare,Biotechnology,,7.6,4.2,2026-12-11,0.79,4.44,2.54,-20.9,,,,,,,,,,,,,keine Schätzungen
+MLAB,,97,93,93,Technology,Scientific & Technical Instruments,,13.7,150.82,2026-12-11,13.52,36.1,4.64,0.0,,,,,,,,,,,,,keine Schätzungen
+BHC,,96,90,47,Healthcare,Drug Manufacturers—Specialty & Generic,,30.3,8.57,2026-12-11,12.22,41.55,4.7,-7.45,,,,,,,,,,,,,keine Schätzungen
+CROX,,96,96,83,Consumer Cyclical,Footwear & Accessories,,170.0,153.76,2026-12-11,7.42,28.11,6.05,-6.59,,,,,,,,,,,,,keine Schätzungen
+SIBN,,96,94,71,Healthcare,Medical Devices,,17.8,24.98,2026-12-11,10.04,41.88,5.32,-4.29,,,,,,,,,,,,,keine Schätzungen
+HUIZ,,96,90,17,Financial Services,Insurance Brokers,,0.5,2.66,2026-12-11,28.76,63.61,1.83,-25.49,,,,,,,,,,,,,keine Schätzungen
+SWIM,,96,89,43,Industrials,Building Products & Equipment,,8.3,9.37,2026-12-11,24.2,46.01,3.02,0.0,,,,,,,,,,,,,keine Schätzungen
+ZETA,,96,98,94,Technology,Software—Application,,182.7,34.2,2026-12-11,2.11,38.03,7.52,-9.38,,,,,,,,,,,,,keine Schätzungen
+ATRC,,96,96,97,Healthcare,Medical Instruments & Supplies,,46.2,59.17,2026-12-11,2.67,43.44,5.8,-10.38,,,,,,,,,,,,,keine Schätzungen
+HAE,,96,98,95,Healthcare,Medical Instruments & Supplies,,78.6,125.48,2026-12-11,4.59,44.04,7.58,-1.92,,,,,,,,,,,,,keine Schätzungen
+VOR,,96,89,87,Healthcare,Biotechnology,,21.2,23.96,2026-12-11,20.48,31.45,4.13,-4.54,,,,,,,,,,,,,keine Schätzungen
+NAUT,,96,98,5,Healthcare,Biotechnology,,17.6,2.09,2026-12-11,-10.12,-1.36,-0.43,-47.09,,,,,,,,,,,,,keine Schätzungen
+ACHC,,96,97,88,Healthcare,Medical Care Facilities,,70.0,33.26,2026-12-11,-0.39,15.55,7.59,-14.28,,,,,,,,,,,,,keine Schätzungen
+EDRY,,96,99,99,Industrials,Marine Shipping,,4.2,38.43,2026-12-11,-10.6,16.42,7.13,-46.51,,,,,,,,,,,,,keine Schätzungen
+IOVA,,96,99,99,Healthcare,Biotechnology,,124.8,6.5,2026-12-11,-35.32,-0.26,7.09,-56.26,,,,,,,,,,,,,keine Schätzungen
+RDWR,,96,80,73,Technology,Software—Infrastructure,,15.5,40.84,2026-12-11,21.78,39.45,4.27,-5.48,,,,,,,,,,,,,keine Schätzungen
+DAO,,96,96,89,Communication Services,Internet Content & Information,,0.7,17.17,2026-12-11,-5.29,20.75,5.63,-17.01,,,,,,,,,,,,,keine Schätzungen
+TISI,,96,90,95,Industrials,Specialty Business Services,,0.7,27.53,2026-12-11,11.52,36.61,5.76,-5.26,,,,,,,,,,,,,keine Schätzungen
+PGNY,,96,96,71,Healthcare,Health Information Services,,34.7,36.41,2026-12-11,12.61,38.8,5.95,-3.98,,,,,,,,,,,,,keine Schätzungen
+KXIN,,96,2,0,Consumer Cyclical,Auto & Truck Dealerships,,1.8,3.14,2026-12-11,34.04,-24.2,-27.53,-98.47,,,,,,,,,,,,,keine Schätzungen
+PAYC,,96,96,94,Technology,Software—Application,,206.3,244.16,2026-12-11,-1.64,35.47,7.38,-10.94,,,,,,,,,,,,,keine Schätzungen
+GEO,,96,96,92,Real Estate,REIT—Healthcare Facilities,,82.6,33.48,2026-12-11,9.53,26.21,7.0,-3.46,,,,,,,,,,,,,keine Schätzungen
+VCTR,,96,94,90,Financial Services,Asset Management,,72.0,119.93,2026-12-11,3.51,25.63,5.31,-6.08,,,,,,,,,,,,,keine Schätzungen
+APLE,,96,95,74,Real Estate,REITâ€”Hotel & Motel,,54.7,19.86,2026-12-11,7.31,28.91,5.59,-2.26,,,,,,,,,,,,,keine Schätzungen
+FLYW,,96,94,80,Technology,Information Technology Services,,46.0,22.65,2026-12-11,9.05,33.25,7.11,-6.56,,,,,,,,,,,,,keine Schätzungen
+TNGX,,96,97,95,Healthcare,Biotechnology,,85.9,26.44,2026-12-11,9.96,9.65,5.63,-19.64,,,,,,,,,,,,,keine Schätzungen
+FROG,,96,96,93,Technology,Software—Application,,252.3,103.68,2026-12-11,1.43,29.94,8.54,-13.67,,,,,,,,,,,,,keine Schätzungen
+HQI,,96,95,95,Industrials,Staffing & Employment Services,,0.6,17.81,2026-12-11,7.99,27.77,3.04,-10.79,,,,,,,,,,,,,keine Schätzungen
+TMCI,,96,98,94,Healthcare,Medical Devices,,1.7,4.25,2026-12-11,-2.02,19.55,6.88,-20.41,,,,,,,,,,,,,keine Schätzungen
+QNST,,96,91,83,Communication Services,Advertising Agencies,,16.1,21.61,2026-12-11,19.91,39.65,5.39,-3.74,,,,,,,,,,,,,keine Schätzungen
+ZS,,96,52,75,Technology,Software—Infrastructure,,739.7,257.98,2026-12-11,12.32,48.71,4.12,-14.79,,,,,,,,,,,,,keine Schätzungen
+SRZN,,96,95,20,Healthcare,Biotechnology,,10.4,31.11,2026-12-11,5.38,18.06,2.99,-10.16,,,,,,,,,,,,,keine Schätzungen
+FNKO,,96,95,88,Consumer Cyclical,Leisure,,6.7,6.57,2026-12-11,2.13,20.79,3.71,-9.25,,,,,,,,,,,,,keine Schätzungen
+LSCC,,96,78,66,Technology,Semiconductors,,364.4,149.03,2026-12-11,29.22,24.48,2.46,-4.02,,,,,,,,,,,,,keine Schätzungen
+PEB,,96,95,84,Real Estate,REIT—Hotel & Motel,,49.3,21.71,2026-12-11,3.38,24.38,5.7,-3.08,,,,,,,,,,,,,keine Schätzungen
+FTNT,,96,78,96,Technology,Software—Infrastructure,,866.9,173.11,2026-12-11,10.7,26.24,5.09,-11.11,,,,,,,,,,,,,keine Schätzungen
+NSIT,,96,97,95,Technology,Information Technology Services,,82.3,160.54,2026-12-11,-2.56,29.01,6.5,-10.17,,,,,,,,,,,,,keine Schätzungen
+IRDM,,96,96,97,Communication Services,Telecom Services,,36.7,45.68,2026-12-11,0.85,6.08,5.8,-17.75,,,,,,,,,,,,,keine Schätzungen
+ALKS,,96,83,89,Healthcare,Biotechnology,,83.1,53.45,2026-12-11,16.18,25.19,3.97,-3.21,,,,,,,,,,,,,keine Schätzungen
+SMMT,,96,55,68,Healthcare,Biotechnology,,155.2,23.96,2026-12-11,40.95,45.47,1.96,-17.52,,,,,,,,,,,,,keine Schätzungen
+COTY,,95,96,41,Consumer Defensive,Household & Personal Products,,23.1,3.64,2026-12-11,-0.68,34.71,5.56,-20.0,,,,,,,,,,,,,keine Schätzungen
+ROIV,,95,93,95,Healthcare,Biotechnology,,294.5,43.69,2026-12-11,11.96,28.73,5.32,-7.42,,,,,,,,,,,,,keine Schätzungen
+INSW,,95,96,97,Industrials,Marine Shipping,,75.9,96.6,2026-12-11,-5.82,15.9,5.82,-19.03,,,,,,,,,,,,,keine Schätzungen
+AMRX,,95,95,90,Healthcare,Drug Manufacturersâ€”Specialty & Generic,,67.9,20.89,2026-12-11,-0.37,24.33,4.6,-10.95,,,,,,,,,,,,,keine Schätzungen
+DHX,,95,96,97,Industrials,Staffing & Employment Services,,1.3,4.16,2026-12-11,-5.95,9.26,4.58,-18.43,,,,,,,,,,,,,keine Schätzungen
+ELF,,95,94,75,Consumer Defensive,Household & Personal Products,,154.8,114.96,2026-12-11,1.48,34.51,3.7,-8.2,,,,,,,,,,,,,keine Schätzungen
+HELE,,95,97,84,Consumer Defensive,Household & Personal Products,,17.3,33.23,2026-12-11,2.02,25.53,7.32,-13.01,,,,,,,,,,,,,keine Schätzungen
+RLJ,,95,94,83,Real Estate,REIT—Hotel & Motel,,24.5,12.99,2026-12-11,4.74,24.44,5.27,-2.26,,,,,,,,,,,,,keine Schätzungen
+HUM,,95,97,91,Healthcare,Healthcare Plans,,697.7,414.77,2026-12-11,-0.72,22.64,7.37,-10.08,,,,,,,,,,,,,keine Schätzungen
+SAIC,,95,95,86,Technology,Information Technology Services,,71.8,159.94,2026-12-11,9.67,35.12,5.51,-5.73,,,,,,,,,,,,,keine Schätzungen
+BAND,,95,98,98,Technology,Software—Infrastructure,,34.6,37.58,2026-12-11,-15.76,-16.35,6.02,-52.09,,,,,,,,,,,,,keine Schätzungen
+OSW,,95,89,27,Consumer Cyclical,Leisure,,24.8,31.52,2026-12-11,10.16,24.38,4.25,-4.14,,,,,,,,,,,,,keine Schätzungen
+CRWD,,95,95,97,Technology,Software—Infrastructure,,2576.9,231.4,2026-12-11,-4.62,24.56,7.72,-17.02,,,,,,,,,,,,,keine Schätzungen
+FRO,,95,96,97,Energy,Oil & Gas Midstream,,184.6,44.74,2026-12-11,-6.78,18.63,5.43,-20.76,,,,,,,,,,,,,keine Schätzungen
+SI,,95,89,57,Financial Services,Banks—Regional,,3.4,24.07,2026-12-11,16.98,32.3,5.17,-9.34,,,,,,,,,,,,,keine Schätzungen
+INFU,,95,95,85,Healthcare,Medical Instruments & Supplies,,2.1,14.69,2026-12-11,3.44,30.52,6.39,-3.86,,,,,,,,,,,,,keine Schätzungen
+SENS,,95,93,87,Healthcare,Diagnostics & Research,,8.9,10.83,2026-12-11,18.1,44.75,2.56,-10.35,,,,,,,,,,,,,keine Schätzungen
+PLX,,95,89,85,Healthcare,Biotechnology,,3.1,3.37,2026-12-11,17.73,36.23,1.26,0.0,,,,,,,,,,,,,keine Schätzungen
+CVLT,,95,93,79,Technology,Software—Application,,109.9,169.3,2026-12-11,5.28,31.76,6.14,-6.08,,,,,,,,,,,,,keine Schätzungen
+REGN,,95,87,77,Healthcare,Biotechnology,,797.5,1041.1,2026-12-11,16.58,35.98,2.9,-1.83,,,,,,,,,,,,,keine Schätzungen
+MANH,,95,96,88,Technology,Software—Application,,173.3,244.01,2026-12-11,1.19,34.67,6.47,-7.15,,,,,,,,,,,,,keine Schätzungen
+INDP,,95,99,93,Healthcare,Biotechnology,,1.4,4.01,2026-12-11,30.09,63.34,6.26,-15.58,,,,,,,,,,,,,keine Schätzungen
+AVPT,,95,92,69,Technology,Software—Infrastructure,,49.7,17.61,2026-12-11,7.26,38.21,5.63,-6.87,,,,,,,,,,,,,keine Schätzungen
+IPAR,,95,91,74,Consumer Defensive,Household & Personal Products,,29.4,137.31,2026-12-11,8.55,25.95,3.77,-3.74,,,,,,,,,,,,,keine Schätzungen
+EXPO,,95,92,58,Industrials,Consulting Services,,40.6,93.28,2026-12-11,13.3,36.16,3.1,-0.81,,,,,,,,,,,,,keine Schätzungen
+CRAI,,95,87,46,Industrials,Consulting Services,,23.4,232.98,2026-12-11,14.9,36.92,3.53,-1.47,,,,,,,,,,,,,keine Schätzungen
+VRNS,,95,94,90,Technology,Software—Infrastructure,,224.2,49.57,2026-12-11,1.2,28.45,6.73,-1.1,,,,,,,,,,,,,keine Schätzungen
+CERT,,95,98,79,Healthcare,Biotechnology,,28.1,10.16,2026-12-11,-4.55,31.34,5.18,-16.86,,,,,,,,,,,,,keine Schätzungen
+AMWL,,95,97,98,Healthcare,Health Information Services,,1.8,10.59,2026-12-11,-11.88,7.36,6.46,-29.31,,,,,,,,,,,,,keine Schätzungen
+ADT,,95,92,39,Industrials,Security & Protection Services,,175.9,9.93,2026-12-11,14.46,35.91,3.1,-0.2,,,,,,,,,,,,,keine Schätzungen
+RDI,,95,93,95,Communication Services,Entertainment,,0.1,1.99,2026-12-11,9.29,33.27,5.89,-14.96,,,,,,,,,,,,,keine Schätzungen
+RGR,,95,92,56,Industrials,Aerospace & Defense,,19.3,51.89,2026-12-11,7.3,25.42,3.66,-4.16,,,,,,,,,,,,,keine Schätzungen
+EXTR,,95,91,52,Technology,Communication Equipment,,41.5,28.56,2026-12-11,14.81,20.46,5.57,-15.28,,,,,,,,,,,,,keine Schätzungen
+CBIO,,95,56,77,Healthcare,Biotechnology,,8.9,22.57,2026-12-11,48.44,35.24,4.75,-16.35,,,,,,,,,,,,,keine Schätzungen
+TRNS,,95,93,65,Industrials,Industrial Distribution,,14.5,106.38,2026-12-11,11.28,23.12,3.56,-4.66,,,,,,,,,,,,,keine Schätzungen
+CAKE,,95,96,94,Consumer Cyclical,Restaurants,,156.3,97.73,2026-12-11,-10.82,13.33,5.79,-18.59,,,,,,,,,,,,,keine Schätzungen
+DOCU,,95,94,85,Technology,Software—Application,,220.9,81.94,2026-12-11,4.11,38.84,6.16,-7.68,,,,,,,,,,,,,keine Schätzungen
+RSSS,,95,21,15,Technology,Information Technology Services,,1.3,3.15,2026-12-11,37.29,37.52,1.21,-0.32,,,,,,,,,,,,,keine Schätzungen
+DRH,,95,92,80,Real Estate,REIT—Hotel & Motel,,47.7,14.92,2026-12-11,6.28,25.27,4.47,-1.52,,,,,,,,,,,,,keine Schätzungen
+TRMD,,94,94,94,Energy,Oil & Gas Midstream,,53.8,35.5,2026-12-11,-2.51,19.92,4.5,-14.38,,,,,,,,,,,,,keine Schätzungen
+PTC,,94,89,28,Technology,Software—Application,,531.5,196.2,2026-12-11,1.09,28.53,2.79,-0.36,,,,,,,,,,,,,keine Schätzungen
+INN,,94,92,55,Real Estate,REIT—Hotel & Motel,,12.3,7.25,2026-12-11,5.45,23.97,5.3,-3.33,,,,,,,,,,,,,keine Schätzungen
+IFBD,,94,95,34,Technology,Software—Application,,0.1,1.39,2026-12-11,17.96,32.2,4.93,-23.63,,,,,,,,,,,,,keine Schätzungen
+TRUP,,94,81,23,Financial Services,Insurance—Specialty,,13.7,37.94,2026-12-11,16.78,38.77,2.51,-2.59,,,,,,,,,,,,,keine Schätzungen
+BILL,,94,77,72,Technology,Software—Application,,180.9,61.75,2026-12-11,15.0,38.67,4.1,-6.45,,,,,,,,,,,,,keine Schätzungen
+MRVI,,94,98,97,Healthcare,Biotechnology,,16.8,6.48,2026-12-11,-12.28,11.5,7.47,-28.0,,,,,,,,,,,,,keine Schätzungen
+RPRX,,94,93,87,Healthcare,Biotechnology,,231.2,69.19,2026-12-11,5.31,21.96,4.93,-4.91,,,,,,,,,,,,,keine Schätzungen
+IDT,,94,95,81,Communication Services,Telecom Services,,16.9,79.58,2026-12-11,-0.02,25.12,4.52,-5.78,,,,,,,,,,,,,keine Schätzungen
+PMTS,,94,94,92,Financial Services,Credit Services,,3.6,27.07,2026-12-11,4.9,26.57,6.93,-11.25,,,,,,,,,,,,,keine Schätzungen
+BLMN,,94,88,68,Consumer Cyclical,Restaurants,,24.6,10.0,2026-12-11,-0.62,18.47,5.29,-15.61,,,,,,,,,,,,,keine Schätzungen
+PCTY,,94,93,77,Technology,Software—Application,,110.0,180.05,2026-12-11,4.78,34.04,5.11,-4.48,,,,,,,,,,,,,keine Schätzungen
+MU,,94,96,99,Technology,Semiconductors,,26030.6,756.75,2026-12-11,-7.6,-4.51,3.77,-37.62,,,,,,,,,,,,,keine Schätzungen
+LTH,,94,91,88,Consumer Cyclical,Leisure,,170.9,45.18,2026-12-11,0.95,19.25,5.09,-8.95,,,,,,,,,,,,,keine Schätzungen
+GIC,,94,95,82,Industrials,Industrial Distribution,,7.2,45.43,2026-12-11,3.16,26.69,4.26,-2.13,,,,,,,,,,,,,keine Schätzungen
+ENR,,94,79,53,Industrials,Electrical Equipment & Parts,,27.9,26.58,2026-12-11,8.66,29.01,2.9,-8.06,,,,,,,,,,,,,keine Schätzungen
+SMWB,,94,95,95,Communication Services,Internet Content & Information,,4.3,7.53,2026-12-11,-10.01,24.52,7.49,-18.95,,,,,,,,,,,,,keine Schätzungen
+SAIL,,94,83,85,Technology,Software—Infrastructure,,131.1,24.61,2026-12-11,15.19,44.92,5.14,-10.38,,,,,,,,,,,,,keine Schätzungen
+ULH,,94,98,60,Industrials,Trucking,,2.0,24.1,2026-12-11,1.67,27.44,6.37,-26.07,,,,,,,,,,,,,keine Schätzungen
+DHT,,94,94,94,Energy,Oil & Gas Midstream,,109.0,21.54,2026-12-11,-1.21,21.61,4.91,-13.16,,,,,,,,,,,,,keine Schätzungen
+EXEL,,94,94,84,Healthcare,Biotechnology,,166.7,67.78,2026-12-11,2.51,24.25,4.69,-6.83,,,,,,,,,,,,,keine Schätzungen
+PCOR,,94,92,37,Technology,Software—Application,,205.6,75.31,2026-12-11,10.1,34.09,4.57,-7.38,,,,,,,,,,,,,keine Schätzungen
+RVMD,,94,95,99,Healthcare,Biotechnology,,438.1,178.87,2026-12-11,-3.1,7.03,4.77,-19.12,,,,,,,,,,,,,keine Schätzungen
+CRVL,,94,93,64,Financial Services,Insurance Brokers,,15.8,89.42,2026-12-11,5.61,33.58,6.0,-4.34,,,,,,,,,,,,,keine Schätzungen
+CKX,,94,95,35,Energy,Oil & Gas E&P,,4.7,14.65,2026-12-11,17.51,30.35,3.0,-18.48,,,,,,,,,,,,,keine Schätzungen
+HBB,,94,95,96,Technology,Consumer Electronics,,2.3,29.25,2026-12-11,-8.42,15.29,4.5,-24.36,,,,,,,,,,,,,keine Schätzungen
+BRBR,,94,23,5,Consumer Defensive,Packaged Foods,,50.8,16.68,2026-12-11,44.16,37.24,-3.49,-49.12,,,,,,,,,,,,,keine Schätzungen
+TRVG,,94,72,97,Communication Services,Internet Content & Information,,0.4,5.45,2026-12-11,28.78,27.61,4.28,-18.54,,,,,,,,,,,,,keine Schätzungen
+DTSS,,94,10,82,Technology,Software—Infrastructure,,1.9,1.11,2026-12-11,88.52,42.14,-5.21,-21.28,,,,,,,,,,,,,keine Schätzungen
+NEO,,94,94,98,Healthcare,Diagnostics & Research,,31.7,17.14,2026-12-11,2.53,26.97,4.07,-13.91,,,,,,,,,,,,,keine Schätzungen
+VREX,,94,91,95,Healthcare,Medical Devices,,15.7,18.18,2026-12-11,-0.58,27.74,3.12,-2.15,,,,,,,,,,,,,keine Schätzungen
+HLF,,94,87,33,Consumer Defensive,Packaged Foods,,26.0,17.78,2026-12-11,16.7,27.97,-0.22,-10.92,,,,,,,,,,,,,keine Schätzungen
+WWW,,94,91,46,Consumer Cyclical,Footwear & Accessories,,26.1,24.45,2026-12-11,9.53,29.75,4.15,-7.03,,,,,,,,,,,,,keine Schätzungen
+TGLS,,94,65,10,Industrials,Building Products & Equipment,,27.7,57.07,2026-12-11,26.79,33.13,0.72,-3.84,,,,,,,,,,,,,keine Schätzungen
+FEIM,,94,91,96,Technology,Communication Equipment,,17.7,80.32,2026-12-11,21.11,25.51,1.78,-9.75,,,,,,,,,,,,,keine Schätzungen
+PK,,94,93,83,Real Estate,REIT—Hotel & Motel,,60.7,16.87,2026-12-11,3.96,23.12,4.37,-2.88,,,,,,,,,,,,,keine Schätzungen
+LIVN,,94,89,72,Healthcare,Medical Devices,,59.2,98.61,2026-12-11,13.47,28.27,3.82,-1.34,,,,,,,,,,,,,keine Schätzungen
+NRC,,94,97,76,Healthcare,Diagnostics & Research,,3.0,25.84,2026-12-11,7.67,27.14,6.05,-5.0,,,,,,,,,,,,,keine Schätzungen
+CBOE,,93,87,55,Financial Services,Financial Data & Stock Exchanges,,389.5,374.47,2026-12-11,10.26,23.25,3.12,-3.67,,,,,,,,,,,,,keine Schätzungen
+ACU,,93,95,90,Consumer Defensive,Household & Personal Products,,2.3,66.41,2026-12-11,0.76,23.85,4.52,-6.13,,,,,,,,,,,,,keine Schätzungen
+POWW,,93,75,65,Industrials,Aerospace & Defense,,2.0,2.83,2026-12-11,15.12,27.83,3.76,-1.74,,,,,,,,,,,,,keine Schätzungen
+HAS,,93,91,60,Consumer Cyclical,Leisure,,268.8,118.85,2026-12-11,7.17,25.88,2.04,-3.6,,,,,,,,,,,,,keine Schätzungen
+EWTX,,93,94,97,Healthcare,Biotechnology,,63.7,45.39,2026-12-11,7.3,17.88,4.29,-7.27,,,,,,,,,,,,,keine Schätzungen
+PRTH,,93,94,31,Technology,Information Technology Services,,4.2,7.93,2026-12-11,0.75,23.72,3.82,-0.13,,,,,,,,,,,,,keine Schätzungen
+CRTO,,93,44,23,Communication Services,Advertising Agencies,,15.4,24.59,2026-12-11,42.05,35.68,1.13,-1.72,,,,,,,,,,,,,keine Schätzungen
+SJ,,93,86,19,Communication Services,Broadcasting,,0.0,1.06,2026-12-11,9.4,3.87,-2.14,-33.33,,,,,,,,,,,,,keine Schätzungen
+PI,,93,80,86,Technology,Communication Equipment,,73.2,191.87,2026-12-11,8.8,28.91,3.01,-8.27,,,,,,,,,,,,,keine Schätzungen
+FCN,,93,89,23,Industrials,Consulting Services,,79.0,212.06,2026-12-11,16.7,28.74,2.6,-1.02,,,,,,,,,,,,,keine Schätzungen
+ZIM,,93,89,91,Industrials,Marine Shipping,,39.9,32.0,2026-12-11,13.24,24.94,3.05,-2.11,,,,,,,,,,,,,keine Schätzungen
+TASK,,93,91,80,Technology,Information Technology Services,,2.0,9.74,2026-12-11,10.15,35.68,3.74,-2.5,,,,,,,,,,,,,keine Schätzungen
+CNK,,93,92,77,Communication Services,Entertainment,,70.8,40.26,2026-12-11,3.58,21.03,4.38,-2.67,,,,,,,,,,,,,keine Schätzungen
+BAH,,93,76,47,Industrials,Consulting Services,,189.6,107.48,2026-12-11,27.57,40.94,1.7,-2.08,,,,,,,,,,,,,keine Schätzungen
+EML,,93,94,65,Industrials,Tools & Accessories,,0.9,30.03,2026-12-11,6.27,23.8,5.8,-11.68,,,,,,,,,,,,,keine Schätzungen
+FTDR,,93,95,80,Consumer Cyclical,Personal Services,,61.2,92.66,2026-12-11,4.61,24.17,5.11,-8.01,,,,,,,,,,,,,keine Schätzungen
+CRSR,,93,95,97,Technology,Computer Hardware,,15.0,11.1,2026-12-11,-12.14,11.24,6.98,-22.65,,,,,,,,,,,,,keine Schätzungen
+CLAR,,93,96,69,Consumer Cyclical,Leisure,,1.8,4.35,2026-12-11,1.95,28.1,3.84,-17.36,,,,,,,,,,,,,keine Schätzungen
+KSS,,93,93,42,Consumer Cyclical,Department Stores,,103.8,22.23,2026-12-11,-4.82,25.59,4.09,-19.54,,,,,,,,,,,,,keine Schätzungen
+UFPT,,93,79,81,Consumer Cyclical,Packaging & Containers,,29.6,319.76,2026-12-11,6.54,24.39,2.25,-4.5,,,,,,,,,,,,,keine Schätzungen
+LPG,,93,92,97,Energy,Oil & Gas Midstream,,26.7,48.0,2026-12-11,-3.72,12.49,4.09,-15.41,,,,,,,,,,,,,keine Schätzungen
+TFX,,93,88,50,Healthcare,Medical Instruments & Supplies,,114.7,166.98,2026-12-11,13.14,26.15,4.55,-1.32,,,,,,,,,,,,,keine Schätzungen
+PKOH,,93,95,96,Industrials,Industrial Distribution,,3.6,42.66,2026-12-11,-4.83,13.63,5.04,-18.54,,,,,,,,,,,,,keine Schätzungen
+AMGN,,93,88,74,Healthcare,Drug Manufacturersâ€”General,,1218.3,472.32,2026-12-11,5.11,22.27,2.84,-2.68,,,,,,,,,,,,,keine Schätzungen
+XHR,,93,91,60,Real Estate,REIT—Hotel & Motel,,17.7,21.68,2026-12-11,4.7,18.08,3.86,-4.03,,,,,,,,,,,,,keine Schätzungen
+KFRC,,93,94,93,Industrials,Staffing & Employment Services,,10.1,50.66,2026-12-11,-6.16,8.56,5.49,-14.92,,,,,,,,,,,,,keine Schätzungen
+FRD,,93,94,95,Basic Materials,Steel,,1.7,36.23,2026-12-11,-7.69,13.33,5.69,-24.57,,,,,,,,,,,,,keine Schätzungen
+PRG,,93,69,57,Industrials,Rental & Leasing Services,,25.9,44.76,2026-12-11,22.09,23.03,2.09,-5.18,,,,,,,,,,,,,keine Schätzungen
+ICLR,,93,95,74,Healthcare,Diagnostics & Research,,190.9,198.55,2026-12-11,3.62,29.06,4.91,-7.86,,,,,,,,,,,,,keine Schätzungen
+BIP,,93,63,53,Utilities,Utilities—Diversified,,88.9,47.46,2026-12-11,18.36,26.41,2.22,-2.14,,,,,,,,,,,,,keine Schätzungen
+OOMA,,93,81,93,Communication Services,Telecom Services,,6.4,21.95,2026-12-11,13.87,17.58,3.99,-6.12,,,,,,,,,,,,,keine Schätzungen
+PRGO,,93,90,74,Healthcare,Drug Manufacturers—Specialty & Generic,,33.6,15.32,2026-12-11,-2.03,25.21,2.23,-9.19,,,,,,,,,,,,,keine Schätzungen
+DFIN,,93,96,59,Financial Services,Capital Markets,,17.6,61.64,2026-12-11,2.08,23.81,3.8,-12.02,,,,,,,,,,,,,keine Schätzungen
+SIF,,93,89,96,Industrials,Aerospace & Defense,,1.4,19.07,2026-12-11,2.01,-1.41,3.46,-32.45,,,,,,,,,,,,,keine Schätzungen
+HOWL,,93,98,95,Healthcare,Biotechnology,,0.4,0.99,2026-12-11,-0.97,35.14,4.85,-9.91,,,,,,,,,,,,,keine Schätzungen
+ACCO,,93,93,79,Industrials,Business Equipment & Supplies,,6.1,4.94,2026-12-11,-0.7,22.44,4.17,-11.47,,,,,,,,,,,,,keine Schätzungen
+DMAC,,93,93,46,Healthcare,Biotechnology,,2.4,9.17,2026-12-11,2.53,26.35,1.18,-14.86,,,,,,,,,,,,,keine Schätzungen
+EVER,,93,93,62,Communication Services,Internet Content & Information,,16.4,28.98,2026-12-11,13.67,33.08,5.58,-5.29,,,,,,,,,,,,,keine Schätzungen
+NAT,,93,93,97,Industrials,Marine Shipping,,35.1,6.55,2026-12-11,-5.9,10.61,4.4,-22.03,,,,,,,,,,,,,keine Schätzungen
+ALRM,,92,91,66,Technology,Softwareâ€”Application,,29.9,67.52,2026-12-11,6.25,27.83,3.98,-1.33,,,,,,,,,,,,,keine Schätzungen
+QMCO,,92,97,99,Technology,Computer Hardware,,32.3,15.14,2026-12-11,-18.05,5.81,6.04,-56.12,,,,,,,,,,,,,keine Schätzungen
+VTRS,,92,94,89,Healthcare,Drug Manufacturers—Specialty & Generic,,177.1,19.2,2026-12-11,0.48,16.42,3.3,-8.27,,,,,,,,,,,,,keine Schätzungen
+MCS,,92,92,93,Communication Services,Entertainment,,5.0,26.95,2026-12-11,-0.31,14.99,4.84,-12.85,,,,,,,,,,,,,keine Schätzungen
+CHEF,,92,90,92,Consumer Defensive,Food Distribution,,49.0,109.22,2026-12-11,2.02,17.96,4.24,-6.18,,,,,,,,,,,,,keine Schätzungen
+MXL,,92,98,99,Technology,Semiconductors,,194.9,43.6,2026-12-11,-31.32,-32.36,4.61,-65.95,,,,,,,,,,,,,keine Schätzungen
+VEON,,92,93,85,Communication Services,Telecom Services,,13.7,75.77,2026-12-11,-4.52,23.82,4.11,-14.34,,,,,,,,,,,,,keine Schätzungen
+BJRI,,92,78,91,Consumer Cyclical,Restaurants,,29.5,61.92,2026-12-11,3.12,15.93,3.71,-16.62,,,,,,,,,,,,,keine Schätzungen
+LH,,92,90,79,Healthcare,Diagnostics & Research,,248.6,377.94,2026-12-11,7.37,25.85,3.37,-2.18,,,,,,,,,,,,,keine Schätzungen
+RHP,,92,89,72,Real Estate,REIT—Hotel & Motel,,73.6,140.62,2026-12-11,6.1,19.36,3.6,-0.57,,,,,,,,,,,,,keine Schätzungen
+INSM,,92,28,38,Healthcare,Biotechnology,,961.3,170.09,2026-12-11,36.02,37.49,0.29,-15.24,,,,,,,,,,,,,keine Schätzungen
+INTA,,92,96,82,Technology,Software—Application,,29.8,41.74,2026-12-11,-4.52,28.88,6.69,-13.92,,,,,,,,,,,,,keine Schätzungen
+PRAX,,92,70,99,Healthcare,Biotechnology,,174.5,385.18,2026-12-11,25.53,21.39,0.89,-4.11,,,,,,,,,,,,,keine Schätzungen
+VNT,,92,89,27,Technology,Scientific & Technical Instruments,,65.0,43.89,2026-12-11,11.86,28.08,1.25,-5.18,,,,,,,,,,,,,keine Schätzungen
+IBN,,92,81,38,Financial Services,Banks—Regional,,227.3,37.38,2026-12-11,14.96,28.54,2.02,-1.35,,,,,,,,,,,,,keine Schätzungen
+FWRD,,92,59,22,Industrials,Integrated Freight & Logistics,,8.5,22.25,2026-12-11,24.6,35.66,-4.58,-26.4,,,,,,,,,,,,,keine Schätzungen
+WEN,,92,57,31,Consumer Cyclical,Restaurants,,52.6,9.59,2026-12-11,24.37,30.65,2.27,-1.24,,,,,,,,,,,,,keine Schätzungen
+FA,,92,95,91,Industrials,Specialty Business Services,,42.3,20.82,2026-12-11,-0.76,17.24,6.35,-13.68,,,,,,,,,,,,,keine Schätzungen
+JAN,,92,84,79,Industrials,Waste Management,,87.0,34.8,2026-12-11,12.27,,,-1.69,,,,,,,,,,,,,keine Schätzungen
+ECPG,,92,96,94,Financial Services,Mortgage Finance,,23.4,100.99,2026-12-11,-2.04,12.03,5.31,-19.96,,,,,,,,,,,,,keine Schätzungen
+TGT,,92,91,91,Consumer Defensive,Discount Stores,,685.7,164.3,2026-12-11,2.37,17.06,4.43,-8.06,,,,,,,,,,,,,keine Schätzungen
+UNFI,,92,64,73,Consumer Defensive,Food Distribution,,29.3,55.13,2026-12-11,14.36,16.38,2.56,-2.04,,,,,,,,,,,,,keine Schätzungen
+PAR,,92,68,15,Technology,Software—Application,,20.5,23.39,2026-12-11,17.66,39.06,0.54,-41.11,,,,,,,,,,,,,keine Schätzungen
+ABNB,,92,88,79,Communication Services,Internet Content & Information,,784.7,189.61,2026-12-11,8.17,22.79,3.76,-0.47,,,,,,,,,,,,,keine Schätzungen
+ASUR,,92,88,46,Technology,Software—Application,,2.5,11.28,2026-12-11,20.53,28.78,3.35,-5.53,,,,,,,,,,,,,keine Schätzungen
+CRT,,92,91,93,Energy,Oil & Gas E&P,,0.2,12.93,2026-12-11,0.75,21.74,5.12,-6.9,,,,,,,,,,,,,keine Schätzungen
+IGR,,92,87,97,Financial Services,Asset Management,,5.3,10.65,2026-12-11,-1.95,-12.62,-1.64,-20.74,,,,,,,,,,,,,keine Schätzungen
+GH,,92,90,97,Healthcare,Diagnostics & Research,,325.6,162.03,2026-12-11,-0.55,17.57,3.95,-13.45,,,,,,,,,,,,,keine Schätzungen
+AVAH,,92,89,96,Healthcare,Medical Care Facilities,,28.1,12.27,2026-12-11,-1.47,24.71,4.38,-14.67,,,,,,,,,,,,,keine Schätzungen
+EXLS,,92,90,64,Technology,Information Technology Services,,86.6,44.25,2026-12-11,5.81,30.2,3.77,-3.74,,,,,,,,,,,,,keine Schätzungen
+ARGX,,92,71,80,Healthcare,Biotechnology,,417.9,1143.43,2026-12-11,20.18,29.75,2.5,-4.33,,,,,,,,,,,,,keine Schätzungen
+CARS,,92,76,57,Consumer Cyclical,Auto & Truck Dealerships,,10.3,13.59,2026-12-11,15.45,25.9,1.71,0.0,,,,,,,,,,,,,keine Schätzungen
+AMPH,,92,90,64,Healthcare,Drug Manufacturersâ€”Specialty & Generic,,13.7,28.98,2026-12-11,4.27,28.93,0.61,-4.8,,,,,,,,,,,,,keine Schätzungen
+SDGR,,92,99,97,Healthcare,Health Information Services,,50.8,22.65,2026-12-11,-14.92,21.4,7.4,-32.17,,,,,,,,,,,,,keine Schätzungen
+A,,92,89,80,Healthcare,Diagnostics & Research,,353.0,176.13,2026-12-11,0.13,23.53,3.76,-4.77,,,,,,,,,,,,,keine Schätzungen
+PLMR,,92,88,74,Financial Services,Insurance—Property & Casualty,,42.6,163.18,2026-12-11,8.64,24.68,3.19,-4.81,,,,,,,,,,,,,keine Schätzungen
+MOD,,92,6,29,Consumer Cyclical,Auto Parts,,551.2,253.0,2026-12-11,69.3,20.92,-2.46,-17.56,,,,,,,,,,,,,keine Schätzungen
+MTD,,92,90,70,Healthcare,Diagnostics & Research,,290.8,1669.49,2026-12-11,0.01,20.74,2.39,-5.27,,,,,,,,,,,,,keine Schätzungen
+HURN,,91,85,86,Industrials,Consulting Services,,62.5,181.74,2026-12-11,2.63,28.62,2.23,-8.43,,,,,,,,,,,,,keine Schätzungen
+SHO,,91,89,62,Real Estate,REIT—Hotel & Motel,,31.5,13.17,2026-12-11,4.79,19.64,3.91,-3.3,,,,,,,,,,,,,keine Schätzungen
+TREX,,91,89,45,Industrials,Building Products & Equipment,,100.3,53.36,2026-12-11,5.38,19.5,2.37,-9.16,,,,,,,,,,,,,keine Schätzungen
+MPC,,91,97,98,Energy,Oil & Gas Refining & Marketing,,985.2,347.71,2026-12-11,-15.46,9.78,5.96,-28.1,,,,,,,,,,,,,keine Schätzungen
+CPA,,91,70,54,Industrials,Airlines,,49.5,158.18,2026-12-11,13.79,21.18,0.47,0.0,,,,,,,,,,,,,keine Schätzungen
+BOOM,,91,72,38,Energy,Oil & Gas Equipment & Services,,4.3,7.99,2026-12-11,15.13,23.4,-0.98,-14.55,,,,,,,,,,,,,keine Schätzungen
+FWONA,,91,81,46,Communication Services,Broadcasting,,26.3,109.85,2026-12-11,15.4,25.32,2.99,0.0,,,,,,,,,,,,,keine Schätzungen
+PVH,,91,83,39,Consumer Cyclical,Apparel Manufacturing,,75.6,94.23,2026-12-11,5.02,15.29,3.59,-5.87,,,,,,,,,,,,,keine Schätzungen
+ARQT,,91,75,66,Healthcare,Biotechnology,,57.6,32.15,2026-12-11,11.06,25.45,1.03,-5.58,,,,,,,,,,,,,keine Schätzungen
+GTE,,91,93,97,Energy,Oil & Gas E&P,,5.3,9.58,2026-12-11,-4.83,8.76,4.08,-18.33,,,,,,,,,,,,,keine Schätzungen
+MSGE,,91,80,86,Communication Services,Entertainment,,35.0,87.97,2026-12-11,9.13,19.76,2.96,-0.51,,,,,,,,,,,,,keine Schätzungen
+EAT,,91,83,84,Consumer Cyclical,Restaurants,,237.2,214.76,2026-12-11,6.29,18.57,2.64,-15.43,,,,,,,,,,,,,keine Schätzungen
+THC,,91,87,89,Healthcare,Medical Care Facilities,,210.9,283.36,2026-12-11,3.38,22.88,2.79,-3.28,,,,,,,,,,,,,keine Schätzungen
+ATI,,91,84,90,Industrials,Metal Fabrication,,309.4,204.74,2026-12-11,11.58,13.41,2.63,-11.67,,,,,,,,,,,,,keine Schätzungen
+LNG,,91,89,74,Energy,Oil & Gas Midstream,,645.2,309.21,2026-12-11,3.71,15.05,3.61,-6.18,,,,,,,,,,,,,keine Schätzungen
+HALO,,91,85,94,Healthcare,Biotechnology,,232.6,100.24,2026-12-11,-8.37,14.64,2.52,-23.59,,,,,,,,,,,,,keine Schätzungen
+AMD,,91,98,98,Technology,Semiconductors,,15904.4,420.28,2026-12-11,-17.86,-5.73,5.72,-35.28,,,,,,,,,,,,,keine Schätzungen
+WHF,,91,90,62,Financial Services,Asset Management,,0.8,8.46,2026-12-11,7.86,23.24,3.65,-0.12,,,,,,,,,,,,,keine Schätzungen
+TAK,,91,88,77,Healthcare,Drug Manufacturers—Specialty & Generic,,69.9,21.93,2026-12-11,5.4,20.7,2.32,-5.15,,,,,,,,,,,,,keine Schätzungen
+AMN,,91,97,94,Healthcare,Medical Care Facilities,,32.6,31.38,2026-12-11,-19.18,1.22,5.32,-35.96,,,,,,,,,,,,,keine Schätzungen
+RYTM,,91,66,44,Healthcare,Biotechnology,,139.5,125.67,2026-12-11,20.48,27.14,1.71,0.0,,,,,,,,,,,,,keine Schätzungen
+VLO,,91,96,98,Energy,Oil & Gas Refining & Marketing,,1052.3,332.46,2026-12-11,-12.82,8.35,5.2,-27.43,,,,,,,,,,,,,keine Schätzungen
+SMTI,,91,91,91,Healthcare,Medical Care Facilities,,3.2,33.07,2026-12-11,-0.2,21.64,4.85,-6.26,,,,,,,,,,,,,keine Schätzungen
+TOMZ,,91,72,7,Industrials,Pollution & Treatment Controls,,0.1,2.39,2026-12-11,21.86,20.77,0.5,-26.23,,,,,,,,,,,,,keine Schätzungen
+FGBI,,91,97,61,Financial Services,Banks—Regional,,0.4,9.68,2026-12-11,-3.7,3.54,1.93,-25.94,,,,,,,,,,,,,keine Schätzungen
+III,,91,91,75,Technology,Information Technology Services,,1.7,6.1,2026-12-11,1.11,28.09,3.08,-7.15,,,,,,,,,,,,,keine Schätzungen
+WPP,,91,92,88,Communication Services,Advertising Agencies,,7.3,26.07,2026-12-11,-1.77,23.57,4.35,-8.2,,,,,,,,,,,,,keine Schätzungen
+BBIO,,91,66,50,Healthcare,Biotechnology,,199.4,89.86,2026-12-11,17.91,21.49,1.75,-1.38,,,,,,,,,,,,,keine Schätzungen
+PTGX,,91,86,94,Healthcare,Biotechnology,,95.3,146.02,2026-12-11,6.11,17.51,4.39,-7.94,,,,,,,,,,,,,keine Schätzungen
+BDX,,91,91,79,Healthcare,Medical Instruments & Supplies,,373.7,209.73,2026-12-11,3.38,22.95,2.77,-4.73,,,,,,,,,,,,,keine Schätzungen
+CHH,,91,75,29,Consumer Cyclical,Lodging,,63.0,125.11,2026-12-11,8.36,15.08,1.47,0.0,,,,,,,,,,,,,keine Schätzungen
+MANU,,91,80,65,Consumer Cyclical,Leisure,,9.2,24.01,2026-12-11,12.11,16.73,2.07,-1.4,,,,,,,,,,,,,keine Schätzungen
+ADP,,91,90,71,Industrials,Staffing & Employment Services,,641.4,311.3,2026-12-11,4.88,25.4,3.93,-2.71,,,,,,,,,,,,,keine Schätzungen
+LLY,,91,91,75,Healthcare,Drug Manufacturers—General,,3839.1,1374.86,2026-12-11,3.2,20.51,3.32,-4.76,,,,,,,,,,,,,keine Schätzungen
+HOG,,91,91,70,Consumer Cyclical,Recreational Vehicles,,72.1,29.75,2026-12-11,-3.03,16.46,5.55,-14.6,,,,,,,,,,,,,keine Schätzungen
+VERX,,91,89,19,Technology,Software—Application,,23.5,17.52,2026-12-11,9.02,29.34,2.78,-15.03,,,,,,,,,,,,,keine Schätzungen
+FET,,91,94,98,Energy,Oil & Gas Equipment & Services,,13.0,70.82,2026-12-11,-10.0,6.19,3.66,-22.1,,,,,,,,,,,,,keine Schätzungen
+BBY,,91,95,87,Consumer Cyclical,Specialty Retail,,296.4,97.54,2026-12-11,-0.02,22.82,5.05,-8.22,,,,,,,,,,,,,keine Schätzungen
+RBLX,,91,61,9,Communication Services,Electronic Gaming & Multimedia,,559.7,71.58,2026-12-11,36.84,42.96,-1.9,-24.13,,,,,,,,,,,,,keine Schätzungen
+SWK,,90,92,71,Industrials,Tools & Accessories,,187.2,101.71,2026-12-11,-1.18,15.96,2.89,-13.38,,,,,,,,,,,,,keine Schätzungen
+NSP,,90,94,92,Industrials,Staffing & Employment Services,,19.3,44.31,2026-12-11,-9.98,9.18,5.1,-17.58,,,,,,,,,,,,,keine Schätzungen
+MSI,,90,86,65,Technology,Communication Equipment,,559.3,549.02,2026-12-11,8.84,20.98,2.43,-3.17,,,,,,,,,,,,,keine Schätzungen
+GNE,,90,91,71,Utilities,Utilities—Regulated Electric,,1.7,18.72,2026-12-11,6.34,23.87,3.18,-2.45,,,,,,,,,,,,,keine Schätzungen
+TVTX,,90,84,97,Healthcare,Biotechnology,,96.3,55.47,2026-12-11,5.75,11.16,4.85,-17.85,,,,,,,,,,,,,keine Schätzungen
+VIRT,,90,88,86,Financial Services,Capital Markets,,70.7,58.97,2026-12-11,3.15,8.28,3.75,-12.51,,,,,,,,,,,,,keine Schätzungen
+DLTR,,90,86,49,Consumer Defensive,Discount Stores,,308.5,147.88,2026-12-11,9.85,24.14,1.71,-4.38,,,,,,,,,,,,,keine Schätzungen
+SWBI,,90,89,59,Industrials,Aerospace & Defense,,11.1,16.16,2026-12-11,8.57,12.17,3.13,-2.0,,,,,,,,,,,,,keine Schätzungen
+USFD,,90,80,58,Consumer Defensive,Food Distribution,,219.9,112.81,2026-12-11,6.73,15.76,1.93,-1.18,,,,,,,,,,,,,keine Schätzungen
+SAFT,,90,87,91,Financial Services,Insurance—Property & Casualty,,12.8,103.93,2026-12-11,0.52,19.48,3.35,-0.19,,,,,,,,,,,,,keine Schätzungen
+DIN,,90,81,28,Consumer Cyclical,Restaurants,,18.3,36.76,2026-12-11,6.46,15.79,1.25,-5.4,,,,,,,,,,,,,keine Schätzungen
+IPSC,,90,85,97,Healthcare,Biotechnology,,1.5,1.79,2026-12-11,14.79,-12.03,-1.49,-39.12,,,,,,,,,,,,,keine Schätzungen
+VSTM,,90,91,86,Healthcare,Biotechnology,,36.0,7.92,2026-12-11,-7.04,22.5,2.83,-21.58,,,,,,,,,,,,,keine Schätzungen
+HRB,,90,87,77,Consumer Cyclical,Personal Services,,86.8,48.62,2026-12-11,1.75,20.2,4.2,-11.43,,,,,,,,,,,,,keine Schätzungen
+USPH,,90,91,73,Healthcare,Medical Care Facilities,,17.5,96.33,2026-12-11,4.9,23.94,1.99,-4.96,,,,,,,,,,,,,keine Schätzungen
+TPC,,90,85,75,Industrials,Engineering & Construction,,48.7,97.59,2026-12-11,10.1,17.24,1.54,-3.61,,,,,,,,,,,,,keine Schätzungen
+DIS,,90,73,41,Communication Services,Entertainment,,1191.4,131.7,2026-12-11,12.21,25.0,1.98,-1.1,,,,,,,,,,,,,keine Schätzungen
+WEYS,,90,97,87,Consumer Cyclical,Footwear & Accessories,,2.2,45.64,2026-12-11,-11.84,13.48,5.67,-26.53,,,,,,,,,,,,,keine Schätzungen
+SIRI,,90,89,71,Communication Services,Broadcasting,,130.0,31.86,2026-12-11,6.4,15.9,4.56,-5.18,,,,,,,,,,,,,keine Schätzungen
+FRHC,,90,76,68,Financial Services,Capital Markets,,30.7,184.26,2026-12-11,8.15,18.48,2.97,-2.6,,,,,,,,,,,,,keine Schätzungen
+HNI,,90,80,81,Industrials,Business Equipment & Supplies,,24.6,50.3,2026-12-11,4.62,21.62,0.34,-2.33,,,,,,,,,,,,,keine Schätzungen
+CCEL,,90,94,62,Healthcare,Medical Care Facilities,,0.0,4.74,2026-12-11,5.16,23.21,2.48,-12.22,,,,,,,,,,,,,keine Schätzungen
+YEXT,,90,93,77,Technology,Software—Infrastructure,,5.6,7.31,2026-12-11,-0.71,31.72,3.85,-16.93,,,,,,,,,,,,,keine Schätzungen
+BATRK,,90,73,68,Communication Services,Entertainment,,26.7,58.7,2026-12-11,12.92,17.67,2.48,0.0,,,,,,,,,,,,,keine Schätzungen
+DGX,,90,87,85,Healthcare,Diagnostics & Research,,253.6,264.44,2026-12-11,5.18,19.78,3.16,-2.64,,,,,,,,,,,,,keine Schätzungen
+RRGB,,90,98,91,Consumer Cyclical,Restaurants,,2.2,6.09,2026-12-11,-22.73,-4.17,4.96,-42.49,,,,,,,,,,,,,keine Schätzungen
+LQDA,,90,84,95,Healthcare,Biotechnology,,138.9,60.98,2026-12-11,29.65,7.56,3.75,-33.01,,,,,,,,,,,,,keine Schätzungen
+DXC,,90,91,50,Technology,Information Technology Services,,55.2,14.58,2026-12-11,1.23,24.92,0.94,-10.55,,,,,,,,,,,,,keine Schätzungen
+AMG,,90,85,76,Financial Services,Asset Management,,115.3,397.15,2026-12-11,3.17,15.86,2.29,-3.99,,,,,,,,,,,,,keine Schätzungen
+HBIO,,90,96,89,Healthcare,Medical Instruments & Supplies,,0.2,8.35,2026-12-11,-2.24,21.39,4.67,-13.74,,,,,,,,,,,,,keine Schätzungen
+V,,90,86,67,Financial Services,Credit Services,,2702.0,429.4,2026-12-11,4.38,20.72,3.01,-2.35,,,,,,,,,,,,,keine Schätzungen
+NL,,90,79,80,Industrials,Security & Protection Services,,0.2,7.6,2026-12-11,9.19,21.54,2.19,-6.7,,,,,,,,,,,,,keine Schätzungen
+WAT,,90,87,82,Healthcare,Diagnostics & Research,,435.5,460.78,2026-12-11,0.85,19.72,3.25,-5.28,,,,,,,,,,,,,keine Schätzungen
+MAR,,90,86,46,Consumer Cyclical,Lodging,,614.9,417.82,2026-12-11,3.4,13.69,2.32,-3.3,,,,,,,,,,,,,keine Schätzungen
+CSL,,90,73,29,Industrials,Building Products & Equipment,,145.1,414.63,2026-12-11,11.26,17.48,0.41,-1.48,,,,,,,,,,,,,keine Schätzungen
+HST,,90,88,67,Real Estate,REIT—Hotel & Motel,,200.4,25.06,2026-12-11,1.31,12.28,3.14,-4.02,,,,,,,,,,,,,keine Schätzungen
+PSX,,90,94,96,Energy,Oil & Gas Refining & Marketing,,809.3,236.42,2026-12-11,-10.04,11.69,4.79,-20.07,,,,,,,,,,,,,keine Schätzungen
+ROP,,90,90,39,Industrials,Specialty Industrial Machinery,,395.4,467.47,2026-12-11,5.26,22.8,3.72,-5.1,,,,,,,,,,,,,keine Schätzungen
+BAX,,89,85,73,Healthcare,Medical Instruments & Supplies,,156.3,25.59,2026-12-11,0.62,15.69,2.45,-9.67,,,,,,,,,,,,,keine Schätzungen
+IDXX,,89,81,18,Healthcare,Diagnostics & Research,,374.8,710.58,2026-12-11,11.98,22.8,1.13,-1.96,,,,,,,,,,,,,keine Schätzungen
+NWL,,89,90,84,Consumer Defensive,Household & Personal Products,,36.8,5.6,2026-12-11,-1.48,13.54,3.41,-18.84,,,,,,,,,,,,,keine Schätzungen
+OPK,,89,90,77,Healthcare,Diagnostics & Research,,7.4,1.76,2026-12-11,6.82,24.53,3.74,-7.37,,,,,,,,,,,,,keine Schätzungen
+PERI,,89,80,37,Communication Services,Internet Content & Information,,8.1,11.3,2026-12-11,10.6,17.68,2.76,-1.31,,,,,,,,,,,,,keine Schätzungen
+NDAQ,,89,84,54,Financial Services,Financial Data & Stock Exchanges,,359.0,111.33,2026-12-11,7.32,19.89,2.76,-4.04,,,,,,,,,,,,,keine Schätzungen
+ALLE,,89,84,52,Industrials,Security & Protection Services,,179.9,186.15,2026-12-11,4.44,21.6,1.51,-3.42,,,,,,,,,,,,,keine Schätzungen
+R,,89,87,67,Industrials,Rental & Leasing Services,,88.8,278.35,2026-12-11,3.24,12.57,3.19,-8.02,,,,,,,,,,,,,keine Schätzungen
+ABBV,,89,88,79,Healthcare,Drug Manufacturersâ€”General,,1591.1,290.78,2026-12-11,1.58,18.79,2.95,-3.16,,,,,,,,,,,,,keine Schätzungen
+RCKY,,89,93,77,Consumer Cyclical,Footwear & Accessories,,2.4,48.45,2026-12-11,-1.44,11.66,4.0,-10.97,,,,,,,,,,,,,keine Schätzungen
+YOU,,89,92,25,Technology,Software—Application,,80.9,53.11,2026-12-11,5.64,5.47,4.41,-14.06,,,,,,,,,,,,,keine Schätzungen
+SYNA,,89,84,44,Technology,Semiconductors,,173.5,116.52,2026-12-11,-0.8,8.64,2.97,-21.04,,,,,,,,,,,,,keine Schätzungen
+KPLT,,89,85,76,Technology,Software—Infrastructure,,3.0,9.2,2026-12-11,12.23,28.89,3.35,-26.52,,,,,,,,,,,,,keine Schätzungen
+MD,,89,91,78,Healthcare,Medical Care Facilities,,19.4,29.3,2026-12-11,-0.32,15.96,3.93,-10.67,,,,,,,,,,,,,keine Schätzungen
+SGC,,89,90,61,Consumer Cyclical,Apparel Manufacturing,,0.6,14.16,2026-12-11,6.16,16.29,3.46,-4.32,,,,,,,,,,,,,keine Schätzungen
+AER,,89,84,53,Industrials,Airports & Air Services,,223.6,171.84,2026-12-11,6.44,16.34,1.86,-3.25,,,,,,,,,,,,,keine Schätzungen
+CVCO,,89,77,33,Consumer Cyclical,Residential Construction,,67.8,688.25,2026-12-11,11.74,22.59,2.17,-3.07,,,,,,,,,,,,,keine Schätzungen
+TEN,,89,93,96,Consumer Cyclical,Auto Parts,,17.8,45.0,2026-12-11,-7.77,7.11,4.45,-20.21,,,,,,,,,,,,,keine Schätzungen
+EW,,89,86,54,Healthcare,Medical Devices,,411.5,105.83,2026-12-11,8.57,19.22,2.98,-1.9,,,,,,,,,,,,,keine Schätzungen
+MCK,,89,88,68,Healthcare,Medical Distribution,,724.8,1071.0,2026-12-11,4.31,20.79,1.81,-3.0,,,,,,,,,,,,,keine Schätzungen
+RMNI,,89,93,61,Technology,Software—Application,,2.8,5.08,2026-12-11,5.93,17.96,4.85,-10.09,,,,,,,,,,,,,keine Schätzungen
+MIRM,,89,53,69,Healthcare,Biotechnology,,66.8,108.63,2026-12-11,17.02,10.27,0.06,-15.51,,,,,,,,,,,,,keine Schätzungen
+SXC,,89,92,85,Basic Materials,Coking Coal,,10.3,9.58,2026-12-11,-5.53,12.71,3.86,-14.46,,,,,,,,,,,,,keine Schätzungen
+MAS,,89,84,43,Industrials,Building Products & Equipment,,169.9,83.09,2026-12-11,4.25,14.98,1.89,-5.5,,,,,,,,,,,,,keine Schätzungen
+OPHC,,89,94,97,Financial Services,Banks—Regional,,0.9,7.69,2026-12-11,-10.55,8.11,4.45,-23.86,,,,,,,,,,,,,keine Schätzungen
+MAN,,89,92,97,Industrials,Staffing & Employment Services,,37.5,43.93,2026-12-11,-4.82,6.75,3.75,-29.12,,,,,,,,,,,,,keine Schätzungen
+HNST,,89,96,94,Consumer Cyclical,Specialty Retail,,10.3,4.58,2026-12-11,-3.93,11.41,6.03,-23.03,,,,,,,,,,,,,keine Schätzungen
+OPCH,,89,87,29,Healthcare,Medical Care Facilities,,152.8,31.56,2026-12-11,1.38,22.05,-1.05,-13.75,,,,,,,,,,,,,keine Schätzungen
+VHI,,89,76,78,Basic Materials,Chemicals,,0.2,18.31,2026-12-11,20.46,23.97,0.97,-1.38,,,,,,,,,,,,,keine Schätzungen
+VEEV,,89,94,89,Healthcare,Health Information Services,,444.0,264.62,2026-12-11,-9.67,19.14,4.24,-18.08,,,,,,,,,,,,,keine Schätzungen
+MTC,,89,98,99,Technology,Software—Application,,0.1,4.87,2026-12-11,-9.91,0.44,2.94,-46.25,,,,,,,,,,,,,keine Schätzungen
+ASC,,89,88,89,Industrials,Marine Shipping,,13.3,17.99,2026-12-11,-3.49,8.89,3.48,-14.26,,,,,,,,,,,,,keine Schätzungen
+DEO,,89,71,51,Consumer Defensive,Beverages—Wineries & Distilleries,,104.1,101.62,2026-12-11,5.33,18.46,0.93,-3.91,,,,,,,,,,,,,keine Schätzungen
+NTRB,,89,96,98,Healthcare,Biotechnology,,0.2,5.89,2026-12-11,0.47,30.17,2.21,-34.48,,,,,,,,,,,,,keine Schätzungen
+MG,,89,88,90,Industrials,Security & Protection Services,,7.7,20.28,2026-12-11,-1.1,11.55,3.19,-6.11,,,,,,,,,,,,,keine Schätzungen
+NET,,89,91,93,Technology,Software—Infrastructure,,1383.7,309.43,2026-12-11,-2.04,15.96,5.62,-19.42,,,,,,,,,,,,,keine Schätzungen
+SHOP,,89,75,45,Technology,Software—Application,,1538.6,161.28,2026-12-11,4.57,21.95,1.61,-10.01,,,,,,,,,,,,,keine Schätzungen
+CXW,,89,92,93,Real Estate,REIT—Specialty,,54.5,31.17,2026-12-11,0.09,13.23,4.93,-12.3,,,,,,,,,,,,,keine Schätzungen
+NIQ,,89,96,94,Financial Services,Asset Management,,24.2,16.45,2026-12-11,-10.81,18.81,3.88,-23.2,,,,,,,,,,,,,keine Schätzungen
+GILD,,88,86,79,Healthcare,Drug Manufacturers—General,,1066.1,166.23,2026-12-11,1.46,16.27,1.81,-6.76,,,,,,,,,,,,,keine Schätzungen
+OUT,,88,87,66,Real Estate,REIT—Specialty,,47.1,33.0,2026-12-11,5.03,10.02,2.63,-2.97,,,,,,,,,,,,,keine Schätzungen
+CFFI,,88,92,82,Financial Services,Banks—Regional,,5.6,99.15,2026-12-11,-5.55,15.34,3.37,-11.65,,,,,,,,,,,,,keine Schätzungen
+ASRV,,88,82,88,Financial Services,Banks—Regional,,0.1,4.78,2026-12-11,3.13,13.55,2.72,-8.22,,,,,,,,,,,,,keine Schätzungen
+IHG,,88,83,58,Consumer Cyclical,Lodging,,37.2,180.14,2026-12-11,4.53,14.74,2.42,-1.62,,,,,,,,,,,,,keine Schätzungen
+TNL,,88,78,26,Consumer Cyclical,Travel Services,,60.7,82.76,2026-12-11,12.77,17.72,1.48,-2.74,,,,,,,,,,,,,keine Schätzungen
+CSCO,,88,69,82,Technology,Communication Equipment,,2209.5,117.58,2026-12-11,11.33,13.07,2.3,-8.86,,,,,,,,,,,,,keine Schätzungen
+MA,,88,84,59,Financial Services,Credit Services,,1926.7,661.33,2026-12-11,4.15,19.58,2.4,-2.38,,,,,,,,,,,,,keine Schätzungen
+JVA,,88,94,62,Consumer Defensive,Packaged Foods,,0.3,4.39,2026-12-11,-8.18,6.82,4.61,-15.09,,,,,,,,,,,,,keine Schätzungen
+SMRT,,88,80,15,Technology,Software—Application,,1.7,1.67,2026-12-11,16.15,25.69,-0.45,-21.23,,,,,,,,,,,,,keine Schätzungen
+PRVA,,88,63,21,Healthcare,Health Information Services,,33.2,27.0,2026-12-11,14.4,17.33,1.55,-3.91,,,,,,,,,,,,,keine Schätzungen
+GENC,,88,69,72,Industrials,Farm & Heavy Construction Machinery,,0.8,18.56,2026-12-11,6.39,14.92,1.49,-7.2,,,,,,,,,,,,,keine Schätzungen
+EPC,,88,92,86,Consumer Defensive,Household & Personal Products,,14.6,26.9,2026-12-11,-4.18,8.48,3.13,-8.83,,,,,,,,,,,,,keine Schätzungen
+ARMK,,88,72,86,Consumer Cyclical,Restaurants,,170.1,58.65,2026-12-11,5.28,12.07,3.62,-5.59,,,,,,,,,,,,,keine Schätzungen
+PFGC,,88,71,26,Consumer Defensive,Food Distribution,,162.7,113.17,2026-12-11,9.0,13.81,1.58,-2.98,,,,,,,,,,,,,keine Schätzungen
+APOG,,88,86,37,Industrials,Building Products & Equipment,,13.0,45.26,2026-12-11,1.41,15.4,1.82,-6.68,,,,,,,,,,,,,keine Schätzungen
+RCL,,88,75,18,Consumer Cyclical,Travel Services,,627.5,330.94,2026-12-11,7.7,15.64,-0.02,-3.34,,,,,,,,,,,,,keine Schätzungen
+PBF,,88,95,98,Energy,Oil & Gas Refining & Marketing,,179.7,56.3,2026-12-11,-21.22,-2.3,5.0,-37.96,,,,,,,,,,,,,keine Schätzungen
+FDS,,88,92,68,Financial Services,Financial Data & Stock Exchanges,,188.5,308.14,2026-12-11,-2.12,17.62,4.56,-10.03,,,,,,,,,,,,,keine Schätzungen
+LEGH,,88,81,76,Consumer Cyclical,Residential Construction,,2.5,28.91,2026-12-11,0.66,13.15,2.97,-10.11,,,,,,,,,,,,,keine Schätzungen
+AYTU,,88,23,18,Healthcare,Biotechnology,,0.5,2.69,2026-12-11,22.08,16.8,1.02,-7.24,,,,,,,,,,,,,keine Schätzungen
+ELAN,,88,79,43,Healthcare,Drug Manufacturers—Specialty & Generic,,141.2,28.11,2026-12-11,12.75,16.99,0.78,-1.75,,,,,,,,,,,,,keine Schätzungen
+MAX,,88,95,33,Communication Services,Internet Content & Information,,13.3,13.42,2026-12-11,3.58,18.45,4.95,-11.42,,,,,,,,,,,,,keine Schätzungen
+CACI,,88,71,79,Technology,Information Technology Services,,148.1,722.9,2026-12-11,12.75,25.75,1.07,-1.74,,,,,,,,,,,,,keine Schätzungen
+LGND,,88,92,85,Healthcare,Biotechnology,,67.9,285.45,2026-12-11,-6.3,6.15,4.31,-11.56,,,,,,,,,,,,,keine Schätzungen
+VVV,,88,58,12,Energy,Oil & Gas Refining & Marketing,,104.3,38.37,2026-12-11,11.58,11.23,0.1,-4.72,,,,,,,,,,,,,keine Schätzungen
+FDBC,,88,93,71,Financial Services,Banks—Regional,,0.9,60.01,2026-12-11,-4.27,15.46,3.89,-13.77,,,,,,,,,,,,,keine Schätzungen
+SNY,,88,68,40,Healthcare,Drug Manufacturers—General,,203.1,52.83,2026-12-11,14.3,19.52,1.49,-3.33,,,,,,,,,,,,,keine Schätzungen
+ACN,,88,91,61,Technology,Information Technology Services,,1329.5,238.93,2026-12-11,0.92,26.36,0.87,-14.81,,,,,,,,,,,,,keine Schätzungen
+TMO,,88,90,87,Healthcare,Diagnostics & Research,,1438.0,671.34,2026-12-11,-2.35,17.8,2.83,-6.97,,,,,,,,,,,,,keine Schätzungen
+FWONK,,88,76,47,Communication Services,Broadcasting,,267.9,112.41,2026-12-11,11.33,18.6,2.36,-0.2,,,,,,,,,,,,,keine Schätzungen
+WTRG,,88,79,65,Utilities,Utilities—Regulated Water,,103.3,47.58,2026-12-11,9.35,19.37,2.25,-0.94,,,,,,,,,,,,,keine Schätzungen
+BH,,88,63,61,Consumer Cyclical,Restaurants,,28.1,405.0,2026-12-11,6.24,15.03,-0.46,-15.08,,,,,,,,,,,,,keine Schätzungen
+ILMN,,88,94,97,Healthcare,Diagnostics & Research,,501.6,198.65,2026-12-11,-15.98,6.04,4.53,-32.36,,,,,,,,,,,,,keine Schätzungen
+TUSK,,88,83,87,Energy,Oil & Gas Equipment & Services,,0.7,3.07,2026-12-11,2.95,6.05,2.79,-20.05,,,,,,,,,,,,,keine Schätzungen
+HPE,,88,96,98,Technology,Communication Equipment,,1002.9,42.14,2026-12-11,-20.42,-4.31,5.55,-42.43,,,,,,,,,,,,,keine Schätzungen
+CMCO,,88,85,52,Industrials,Farm & Heavy Construction Machinery,,7.8,19.25,2026-12-11,8.98,18.61,-0.42,-15.99,,,,,,,,,,,,,keine Schätzungen
+VRSN,,88,83,72,Technology,Software—Infrastructure,,328.3,324.75,2026-12-11,4.64,14.97,3.54,-3.75,,,,,,,,,,,,,keine Schätzungen
+MHK,,87,85,69,Consumer Cyclical,"Furnishings, Fixtures & Appliances",,161.6,141.52,2026-12-11,2.84,18.43,1.59,-9.63,,,,,,,,,,,,,keine Schätzungen
+CAH,,87,89,70,Healthcare,Medical Distribution,,460.9,267.29,2026-12-11,2.43,16.54,2.41,-5.83,,,,,,,,,,,,,keine Schätzungen
+GWW,,87,88,64,Industrials,Industrial Distribution,,401.6,1425.41,2026-12-11,2.41,11.32,2.46,-5.14,,,,,,,,,,,,,keine Schätzungen
+HCSG,,87,83,62,Healthcare,Medical Care Facilities,,15.4,25.62,2026-12-11,6.57,15.41,2.35,-3.47,,,,,,,,,,,,,keine Schätzungen
+RSVR,,87,79,53,Communication Services,Entertainment,,0.7,11.14,2026-12-11,10.85,11.82,2.96,0.0,,,,,,,,,,,,,keine Schätzungen
+VLRS,,87,67,17,Industrials,Airlines,,5.8,8.58,2026-12-11,19.12,15.23,-2.43,-19.29,,,,,,,,,,,,,keine Schätzungen
+COLM,,87,87,37,Consumer Cyclical,Apparel Manufacturing,,52.8,69.94,2026-12-11,3.29,13.75,2.48,-13.65,,,,,,,,,,,,,keine Schätzungen
+EXPD,,87,84,83,Industrials,Integrated Freight & Logistics,,261.0,201.22,2026-12-11,2.52,17.01,2.73,-3.23,,,,,,,,,,,,,keine Schätzungen
+UI,,87,72,34,Technology,Communication Equipment,,57.1,729.36,2026-12-11,13.73,9.76,0.34,-32.45,,,,,,,,,,,,,keine Schätzungen
+UG,,87,90,64,Consumer Defensive,Household & Personal Products,,0.1,7.92,2026-12-11,7.75,13.78,1.67,-13.54,,,,,,,,,,,,,keine Schätzungen
+CDW,,87,92,63,Technology,Information Technology Services,,239.8,167.82,2026-12-11,3.93,21.67,3.42,-8.88,,,,,,,,,,,,,keine Schätzungen
+CLX,,87,63,18,Consumer Defensive,Household & Personal Products,,274.0,113.39,2026-12-11,16.14,17.93,-0.67,-7.32,,,,,,,,,,,,,keine Schätzungen
+EHC,,87,85,73,Healthcare,Medical Care Facilities,,128.8,132.02,2026-12-11,0.18,14.99,2.88,-7.36,,,,,,,,,,,,,keine Schätzungen
+CSTL,,87,85,92,Healthcare,Diagnostics & Research,,15.4,35.66,2026-12-11,3.48,25.78,0.49,-17.15,,,,,,,,,,,,,keine Schätzungen
+DTIL,,87,91,70,Healthcare,Biotechnology,,3.0,7.33,2026-12-11,-1.34,2.7,5.75,-30.85,,,,,,,,,,,,,keine Schätzungen
+EPAM,,87,93,52,Technology,Information Technology Services,,170.3,155.08,2026-12-11,7.66,31.07,-0.74,-29.95,,,,,,,,,,,,,keine Schätzungen
+AVTR,,87,95,94,Basic Materials,Specialty Chemicals,,142.6,13.41,2026-12-11,-13.69,13.24,4.23,-22.44,,,,,,,,,,,,,keine Schätzungen
+CCEP,,87,82,58,Consumer Defensive,Beverages—Non-Alcoholic,,195.0,117.3,2026-12-11,4.06,14.83,2.08,-4.16,,,,,,,,,,,,,keine Schätzungen
+RRC,,87,90,53,Energy,Oil & Gas E&P,,225.8,48.24,2026-12-11,0.38,14.14,3.13,-14.44,,,,,,,,,,,,,keine Schätzungen
+LYV,,87,69,53,Communication Services,Entertainment,,451.8,195.93,2026-12-11,9.63,14.16,2.03,0.0,,,,,,,,,,,,,keine Schätzungen
+BATRA,,87,75,69,Communication Services,Entertainment,,3.1,61.92,2026-12-11,8.99,13.73,2.28,0.0,,,,,,,,,,,,,keine Schätzungen
+RXST,,87,19,15,Healthcare,Medical Devices,,4.5,7.8,2026-12-11,47.23,31.89,-3.87,-40.41,,,,,,,,,,,,,keine Schätzungen
+DBX,,87,76,88,Technology,Software—Infrastructure,,166.3,36.56,2026-12-11,2.55,19.86,3.86,-6.85,,,,,,,,,,,,,keine Schätzungen
+RELX,,87,81,36,Communication Services,Publishing,,85.0,41.79,2026-12-11,6.35,18.96,2.97,-3.35,,,,,,,,,,,,,keine Schätzungen
+NABL,,87,79,22,Technology,Information Technology Services,,7.7,5.24,2026-12-11,6.16,18.8,-0.29,-31.68,,,,,,,,,,,,,keine Schätzungen
+TNK,,87,80,94,Energy,Oil & Gas Midstream,,40.4,88.72,2026-12-11,-5.24,8.58,2.7,-17.94,,,,,,,,,,,,,keine Schätzungen
+OMER,,87,96,99,Healthcare,Biotechnology,,19.9,14.79,2026-12-11,-10.93,5.25,2.28,-29.74,,,,,,,,,,,,,keine Schätzungen
+WMG,,87,71,44,Communication Services,Entertainment,,65.2,33.71,2026-12-11,8.06,17.52,1.57,-1.13,,,,,,,,,,,,,keine Schätzungen
+KRYS,,87,68,88,Healthcare,Biotechnology,,90.8,353.03,2026-12-11,8.3,11.74,2.06,-6.64,,,,,,,,,,,,,keine Schätzungen
+AXTA,,87,75,52,Basic Materials,Specialty Chemicals,,59.7,38.05,2026-12-11,7.15,16.33,0.91,-2.88,,,,,,,,,,,,,keine Schätzungen
+CNC,,87,93,94,Healthcare,Healthcare Plans,,358.2,60.89,2026-12-11,-9.6,3.41,4.23,-19.89,,,,,,,,,,,,,keine Schätzungen
+IQV,,87,91,92,Healthcare,Diagnostics & Research,,366.5,255.74,2026-12-11,-2.99,17.24,3.44,-8.46,,,,,,,,,,,,,keine Schätzungen
+G,,87,86,42,Technology,Information Technology Services,,85.4,43.99,2026-12-11,8.43,23.95,1.55,-7.44,,,,,,,,,,,,,keine Schätzungen
+SB,,87,87,94,Industrials,Marine Shipping,,8.7,7.9,2026-12-11,-0.53,9.3,3.21,-12.93,,,,,,,,,,,,,keine Schätzungen
+SXT,,87,63,84,Basic Materials,Specialty Chemicals,,56.1,130.29,2026-12-11,4.19,11.55,2.38,-4.88,,,,,,,,,,,,,keine Schätzungen
+CHD,,87,80,50,Consumer Defensive,Household & Personal Products,,226.5,111.59,2026-12-11,3.64,12.42,1.31,-2.75,,,,,,,,,,,,,keine Schätzungen
+BZUN,,87,88,37,Consumer Cyclical,Internet Retail,,1.1,3.21,2026-12-11,-2.23,12.85,1.28,-16.3,,,,,,,,,,,,,keine Schätzungen
+SENEB,,87,82,90,Consumer Defensive,Packaged Foods,,0.0,36.14,2026-12-11,5.5,10.4,3.47,-13.35,,,,,,,,,,,,,keine Schätzungen
+NUE,,87,87,91,Basic Materials,Steel,,360.6,251.41,2026-12-11,-2.32,7.32,3.24,-9.45,,,,,,,,,,,,,keine Schätzungen
+AVNT,,86,82,75,Basic Materials,Specialty Chemicals,,33.3,43.1,2026-12-11,0.51,11.08,1.41,-9.35,,,,,,,,,,,,,keine Schätzungen
+NPK,,86,72,80,Industrials,Aerospace & Defense,,16.2,160.5,2026-12-11,6.72,14.38,1.89,-3.65,,,,,,,,,,,,,keine Schätzungen
+ESCA,,86,89,83,Consumer Cyclical,Leisure,,0.8,20.27,2026-12-11,0.53,7.0,4.02,-9.58,,,,,,,,,,,,,keine Schätzungen
+ULTA,,86,85,57,Consumer Cyclical,Specialty Retail,,317.6,637.04,2026-12-11,1.95,16.08,-0.62,-9.87,,,,,,,,,,,,,keine Schätzungen
+CTOS,,86,85,78,Industrials,Rental & Leasing Services,,8.8,9.42,2026-12-11,-3.29,1.15,3.02,-21.3,,,,,,,,,,,,,keine Schätzungen
+COLD,,86,87,73,Real Estate,REIT—Industrial,,71.6,15.59,2026-12-11,3.09,11.66,2.84,-6.59,,,,,,,,,,,,,keine Schätzungen
+MGYR,,86,84,69,Financial Services,Banks—Regional,,0.5,21.25,2026-12-11,1.39,14.76,2.59,-7.15,,,,,,,,,,,,,keine Schätzungen
+WST,,86,92,85,Healthcare,Medical Instruments & Supplies,,282.0,366.52,2026-12-11,-5.33,9.71,4.36,-12.27,,,,,,,,,,,,,keine Schätzungen
+SKY,,86,70,55,Consumer Cyclical,Residential Construction,,56.1,99.49,2026-12-11,12.42,19.87,0.78,0.0,,,,,,,,,,,,,keine Schätzungen
+TRGP,,86,88,88,Energy,Oil & Gas Midstream,,388.7,290.82,2026-12-11,-0.56,7.8,3.08,-7.67,,,,,,,,,,,,,keine Schätzungen
+MTCH,,86,85,83,Communication Services,Internet Content & Information,,148.9,43.48,2026-12-11,3.97,15.23,2.95,-6.55,,,,,,,,,,,,,keine Schätzungen
+DAC,,86,88,92,Industrials,Marine Shipping,,26.0,147.99,2026-12-11,-3.59,9.07,3.28,-12.54,,,,,,,,,,,,,keine Schätzungen
+TXN,,86,91,74,Technology,Semiconductors,,2279.2,275.85,2026-12-11,-4.33,2.73,2.5,-16.15,,,,,,,,,,,,,keine Schätzungen
+PAG,,86,81,84,Consumer Cyclical,Auto & Truck Dealerships,,95.4,213.14,2026-12-11,1.94,13.57,2.93,-3.32,,,,,,,,,,,,,keine Schätzungen
+HTHT,,86,69,46,Consumer Cyclical,Lodging,,94.0,53.87,2026-12-11,10.1,16.7,0.62,-1.84,,,,,,,,,,,,,keine Schätzungen
+ABM,,86,87,70,Industrials,Specialty Business Services,,20.5,53.5,2026-12-11,0.68,16.84,2.22,-3.83,,,,,,,,,,,,,keine Schätzungen
+SBGI,,86,58,41,Communication Services,Broadcasting,,10.1,16.66,2026-12-11,19.57,21.64,1.45,-1.48,,,,,,,,,,,,,keine Schätzungen
+HLT,,86,82,40,Consumer Cyclical,Lodging,,626.6,365.18,2026-12-11,2.26,10.8,1.75,-3.8,,,,,,,,,,,,,keine Schätzungen
+DELL,,86,98,99,Technology,Computer Hardware,,3252.8,300.8,2026-12-11,-26.59,-17.01,6.14,-48.81,,,,,,,,,,,,,keine Schätzungen
+CHT,,86,80,59,Communication Services,Telecom Services,,9.0,51.52,2026-12-11,5.82,16.83,2.12,0.0,,,,,,,,,,,,,keine Schätzungen
+PG,,86,78,42,Consumer Defensive,Household & Personal Products,,1577.8,173.06,2026-12-11,5.41,15.66,1.18,-2.27,,,,,,,,,,,,,keine Schätzungen
+AWK,,86,76,57,Utilities,Utilities—Regulated Water,,294.1,157.89,2026-12-11,9.52,17.68,2.05,-0.7,,,,,,,,,,,,,keine Schätzungen
+AIZ,,86,89,78,Financial Services,Insuranceâ€”Specialty,,114.6,300.1,2026-12-11,0.25,13.17,3.52,-8.28,,,,,,,,,,,,,keine Schätzungen
+TW,,86,83,30,Financial Services,Capital Markets,,177.0,127.02,2026-12-11,3.62,13.84,1.49,-4.2,,,,,,,,,,,,,keine Schätzungen
+VFC,,86,88,13,Consumer Cyclical,Apparel Manufacturing,,185.8,18.1,2026-12-11,-1.82,8.03,-0.03,-18.26,,,,,,,,,,,,,keine Schätzungen
+RYAN,,86,76,41,Financial Services,Insurance—Specialty,,84.2,47.23,2026-12-11,5.44,20.59,1.5,-11.72,,,,,,,,,,,,,keine Schätzungen
+AJG,,86,84,51,Financial Services,Insurance Brokers,,417.5,276.24,2026-12-11,2.87,16.01,2.65,-5.33,,,,,,,,,,,,,keine Schätzungen
+NMM,,86,90,94,Industrials,Marine Shipping,,14.8,84.65,2026-12-11,-3.53,7.51,2.93,-12.31,,,,,,,,,,,,,keine Schätzungen
+SCL,,86,82,82,Basic Materials,Specialty Chemicals,,9.8,63.19,2026-12-11,-2.75,10.24,1.1,-10.01,,,,,,,,,,,,,keine Schätzungen
+ETSY,,86,93,70,Consumer Cyclical,Internet Retail,,266.8,76.02,2026-12-11,-8.61,4.89,4.16,-21.01,,,,,,,,,,,,,keine Schätzungen
+CCL,,86,67,13,Consumer Cyclical,Travel Services,,500.0,29.46,2026-12-11,4.9,10.89,-1.04,-11.49,,,,,,,,,,,,,keine Schätzungen
+MORN,,86,90,63,Financial Services,Financial Data & Stock Exchanges,,57.8,229.07,2026-12-11,1.05,18.52,3.67,-7.87,,,,,,,,,,,,,keine Schätzungen
+GO,,86,88,81,Consumer Defensive,Grocery Stores,,28.3,11.17,2026-12-11,-8.88,13.08,1.6,-20.33,,,,,,,,,,,,,keine Schätzungen
+TWIN,,86,87,91,Industrials,Specialty Industrial Machinery,,1.6,22.77,2026-12-11,-6.59,7.03,2.71,-20.54,,,,,,,,,,,,,keine Schätzungen
+KRT,,86,82,97,Consumer Cyclical,Packaging & Containers,,9.4,37.42,2026-12-11,-14.05,2.17,2.73,-30.55,,,,,,,,,,,,,keine Schätzungen
+UVE,,86,90,88,Financial Services,Insurance—Property & Casualty,,10.3,44.55,2026-12-11,-5.24,8.7,4.18,-9.05,,,,,,,,,,,,,keine Schätzungen
+PAY,,86,68,90,Technology,Information Technology Services,,21.4,34.23,2026-12-11,3.52,14.49,3.11,-23.25,,,,,,,,,,,,,keine Schätzungen
+JAZZ,,86,85,88,Healthcare,Biotechnology,,176.0,245.63,2026-12-11,6.04,8.08,3.47,-6.11,,,,,,,,,,,,,keine Schätzungen
+WELL,,85,76,76,Real Estate,REIT—Healthcare Facilities,,695.0,251.32,2026-12-11,4.85,11.96,2.23,-1.25,,,,,,,,,,,,,keine Schätzungen
+KO,,85,85,76,Consumer Defensive,Beverages—Non-Alcoholic,,1761.7,94.18,2026-12-11,0.55,12.04,2.42,-4.8,,,,,,,,,,,,,keine Schätzungen
+SPT,,85,92,89,Technology,Software—Application,,9.5,10.23,2026-12-11,-8.87,18.64,3.89,-21.93,,,,,,,,,,,,,keine Schätzungen
+HEI,,85,55,30,Industrials,Aerospace & Defense,,145.9,363.94,2026-12-11,11.2,13.67,0.41,-2.86,,,,,,,,,,,,,keine Schätzungen
+SIGI,,85,81,55,Financial Services,Insurance—Property & Casualty,,47.1,100.14,2026-12-11,2.94,11.9,2.14,-5.27,,,,,,,,,,,,,keine Schätzungen
+MASS,,85,90,93,Healthcare,Medical Devices,,4.0,9.31,2026-12-11,-13.48,5.16,3.6,-27.66,,,,,,,,,,,,,keine Schätzungen
+ZLAB,,85,78,84,Healthcare,Biotechnology,,23.5,24.14,2026-12-11,1.32,11.04,2.25,-10.59,,,,,,,,,,,,,keine Schätzungen
+ITT,,85,63,60,Industrials,Specialty Industrial Machinery,,197.7,224.82,2026-12-11,7.83,11.55,1.08,-3.32,,,,,,,,,,,,,keine Schätzungen
+AGYS,,85,89,65,Technology,Softwareâ€”Application,,31.1,111.29,2026-12-11,-3.41,15.78,3.85,-10.83,,,,,,,,,,,,,keine Schätzungen
+RUSHB,,85,92,87,Consumer Cyclical,Auto & Truck Dealerships,,5.4,54.5,2026-12-11,-5.92,8.26,3.26,-11.9,,,,,,,,,,,,,keine Schätzungen
+PDEX,,85,92,91,Healthcare,Medical Instruments & Supplies,,2.3,66.78,2026-12-11,4.29,10.79,4.56,-9.03,,,,,,,,,,,,,keine Schätzungen
+CCK,,85,75,64,Consumer Cyclical,Packaging & Containers,,93.4,123.38,2026-12-11,4.38,12.44,1.08,-1.56,,,,,,,,,,,,,keine Schätzungen
+LNTH,,85,88,87,Healthcare,Diagnostics & Research,,90.5,102.1,2026-12-11,1.06,6.14,3.51,-7.97,,,,,,,,,,,,,keine Schätzungen
+SJM,,85,82,76,Consumer Defensive,Packaged Foods,,168.3,130.23,2026-12-11,1.6,15.11,2.48,-4.36,,,,,,,,,,,,,keine Schätzungen
+MMYT,,85,31,18,Consumer Cyclical,Travel Services,,45.2,60.2,2026-12-11,24.98,22.17,-1.29,-30.32,,,,,,,,,,,,,keine Schätzungen
+VKTX,,85,26,37,Healthcare,Biotechnology,,141.1,38.15,2026-12-11,32.97,18.22,0.3,-9.45,,,,,,,,,,,,,keine Schätzungen
+H,,85,71,28,Consumer Cyclical,Lodging,,132.9,191.77,2026-12-11,6.44,10.77,1.53,-4.95,,,,,,,,,,,,,keine Schätzungen
+DD,,85,72,51,Basic Materials,Specialty Chemicals,,170.3,154.78,2026-12-11,7.22,11.25,0.76,-3.7,,,,,,,,,,,,,keine Schätzungen
+CLOV,,85,97,91,Healthcare,Healthcare Plans,,20.4,3.92,2026-12-11,-11.11,2.28,5.34,-27.54,,,,,,,,,,,,,keine Schätzungen
+ATRO,,85,44,82,Industrials,Aerospace & Defense,,34.7,70.1,2026-12-11,14.22,6.08,-0.04,-24.99,,,,,,,,,,,,,keine Schätzungen
+SONO,,85,78,56,Technology,Consumer Electronics,,30.1,18.25,2026-12-11,3.56,17.08,1.62,-8.01,,,,,,,,,,,,,keine Schätzungen
+SAM,,85,74,20,Consumer Defensive,Beverages—Brewers,,40.5,222.08,2026-12-11,9.12,12.38,-0.78,-14.6,,,,,,,,,,,,,keine Schätzungen
+FORR,,85,78,93,Industrials,Consulting Services,,1.3,9.58,2026-12-11,-7.33,7.46,3.26,-24.27,,,,,,,,,,,,,keine Schätzungen
+SBH,,85,86,62,Consumer Cyclical,Specialty Retail,,24.8,17.57,2026-12-11,-0.7,13.99,1.41,-14.46,,,,,,,,,,,,,keine Schätzungen
+ASND,,85,79,60,Healthcare,Biotechnology,,177.6,269.33,2026-12-11,6.16,10.21,2.0,-4.27,,,,,,,,,,,,,keine Schätzungen
+BSY,,85,86,20,Technology,Software—Application,,104.6,40.18,2026-12-11,-0.63,13.7,2.63,-11.33,,,,,,,,,,,,,keine Schätzungen
+ANET,,85,89,87,Technology,Computer Hardware,,1420.8,189.56,2026-12-11,0.85,10.14,2.99,-12.54,,,,,,,,,,,,,keine Schätzungen
+KINS,,85,93,85,Financial Services,Insurance—Property & Casualty,,2.2,20.09,2026-12-11,-1.5,10.7,3.2,-13.52,,,,,,,,,,,,,keine Schätzungen
+QGEN,,85,83,62,Healthcare,Diagnostics & Research,,209.6,48.64,2026-12-11,-0.21,15.24,-0.15,-11.82,,,,,,,,,,,,,keine Schätzungen
+AWR,,85,74,73,Utilities,Utilities—Regulated Water,,19.6,92.2,2026-12-11,6.91,13.13,2.25,0.0,,,,,,,,,,,,,keine Schätzungen
+CTAS,,85,84,61,Industrials,Specialty Business Services,,433.3,223.09,2026-12-11,2.35,15.2,1.54,-2.4,,,,,,,,,,,,,keine Schätzungen
+ASX,,85,92,98,Technology,Semiconductors,,377.1,31.2,2026-12-11,-16.8,-10.67,3.0,-34.45,,,,,,,,,,,,,keine Schätzungen
+TRV,,85,88,84,Financial Services,Insurance—Property & Casualty,,571.5,379.68,2026-12-11,-3.11,10.55,3.19,-6.94,,,,,,,,,,,,,keine Schätzungen
+SMP,,85,74,39,Consumer Cyclical,Auto Parts,,6.2,43.68,2026-12-11,5.84,13.86,0.54,-4.28,,,,,,,,,,,,,keine Schätzungen
+FSTR,,85,88,67,Industrials,Railroads,,1.8,39.07,2026-12-11,2.82,5.02,2.3,-13.5,,,,,,,,,,,,,keine Schätzungen
+SPG,,85,80,57,Real Estate,REIT—Retail,,296.2,227.78,2026-12-11,4.61,10.07,1.97,-2.21,,,,,,,,,,,,,keine Schätzungen
+APT,,85,82,57,Industrials,Building Products & Equipment,,0.4,5.98,2026-12-11,2.6,12.2,1.84,-10.08,,,,,,,,,,,,,keine Schätzungen
+MITK,,85,90,86,Technology,Software—Application,,11.1,16.75,2026-12-11,-5.37,-0.02,3.53,-16.83,,,,,,,,,,,,,keine Schätzungen
+MPWR,,85,77,48,Technology,Semiconductors,,1205.6,1361.21,2026-12-11,4.52,1.73,1.06,-19.21,,,,,,,,,,,,,keine Schätzungen
+BLKB,,84,85,62,Technology,Software—Application,,20.1,49.14,2026-12-11,-4.66,18.41,0.69,-23.58,,,,,,,,,,,,,keine Schätzungen
+SENEA,,84,77,89,Consumer Defensive,Packaged Foods,,15.2,35.69,2026-12-11,4.58,8.59,3.27,-13.92,,,,,,,,,,,,,keine Schätzungen
+RHI,,84,94,86,Industrials,Staffing & Employment Services,,71.0,34.14,2026-12-11,-10.44,3.35,3.75,-24.45,,,,,,,,,,,,,keine Schätzungen
+TYL,,84,87,34,Technology,Software—Application,,276.9,413.63,2026-12-11,5.34,20.37,2.41,-11.04,,,,,,,,,,,,,keine Schätzungen
+FLGT,,84,85,66,Healthcare,Diagnostics & Research,,7.4,23.25,2026-12-11,3.13,21.28,0.15,-18.85,,,,,,,,,,,,,keine Schätzungen
+PXS,,84,94,98,Industrials,Marine Shipping,,0.6,5.34,2026-12-11,-16.02,2.39,3.6,-34.8,,,,,,,,,,,,,keine Schätzungen
+PNRG,,84,53,73,Energy,Oil & Gas E&P,,13.5,232.42,2026-12-11,7.85,11.44,2.21,-14.74,,,,,,,,,,,,,keine Schätzungen
+GFF,,84,81,71,Industrials,Tools & Accessories,,34.2,99.17,2026-12-11,-1.26,8.36,1.9,-8.18,,,,,,,,,,,,,keine Schätzungen
+NDSN,,84,78,76,Industrials,Specialty Industrial Machinery,,109.8,325.99,2026-12-11,0.07,8.64,1.3,-3.72,,,,,,,,,,,,,keine Schätzungen
+SPOT,,84,83,42,Communication Services,Internet Content & Information,,896.7,633.95,2026-12-11,9.17,22.68,3.0,-2.22,,,,,,,,,,,,,keine Schätzungen
+BHVN,,84,90,70,Healthcare,Biotechnology,,38.6,13.45,2026-12-11,-2.09,7.0,2.04,-20.65,,,,,,,,,,,,,keine Schätzungen
+RCMT,,84,86,96,Industrials,Engineering & Construction,,2.1,31.12,2026-12-11,-11.31,1.87,4.37,-25.94,,,,,,,,,,,,,keine Schätzungen
+PRLD,,84,82,98,Healthcare,Biotechnology,,1.6,3.71,2026-12-11,-2.46,-12.76,3.98,-44.04,,,,,,,,,,,,,keine Schätzungen
+MMM,,84,72,56,Industrials,Specialty Industrial Machinery,,627.6,186.55,2026-12-11,4.68,14.38,1.49,-3.41,,,,,,,,,,,,,keine Schätzungen
+ALGT,,84,73,31,Industrials,Airlines,,43.6,95.34,2026-12-11,14.44,10.38,-1.31,-19.99,,,,,,,,,,,,,keine Schätzungen
+ICUI,,84,81,65,Healthcare,Medical Instruments & Supplies,,43.8,169.79,2026-12-11,0.58,11.91,1.52,-9.33,,,,,,,,,,,,,keine Schätzungen
+REAL,,84,88,16,Consumer Cyclical,Specialty Retail,,48.2,12.33,2026-12-11,6.17,13.51,-0.36,-27.04,,,,,,,,,,,,,keine Schätzungen
+PRCT,,84,42,10,Healthcare,Medical Devices,,28.3,27.81,2026-12-11,26.36,22.56,-1.05,-22.96,,,,,,,,,,,,,keine Schätzungen
+DAL,,84,81,65,Industrials,Airlines,,516.7,85.58,2026-12-11,3.59,8.88,1.81,-8.14,,,,,,,,,,,,,keine Schätzungen
+TTC,,84,82,60,Industrials,Tools & Accessories,,66.7,101.94,2026-12-11,-1.75,5.68,0.86,-6.34,,,,,,,,,,,,,keine Schätzungen
+CASY,,84,47,25,Consumer Defensive,Grocery Stores,,309.4,739.94,2026-12-11,7.72,-1.23,0.74,-19.11,,,,,,,,,,,,,keine Schätzungen
+CMG,,84,63,35,Consumer Cyclical,Restaurants,,629.8,40.01,2026-12-11,17.77,18.44,-0.15,-2.1,,,,,,,,,,,,,keine Schätzungen
+ICE,,84,79,48,Financial Services,Financial Data & Stock Exchanges,,550.0,180.04,2026-12-11,6.84,15.75,1.13,-2.2,,,,,,,,,,,,,keine Schätzungen
+RDVT,,84,93,93,Technology,Software—Application,,13.6,65.89,2026-12-11,-12.03,7.98,4.94,-20.04,,,,,,,,,,,,,keine Schätzungen
+ACEL,,84,84,36,Consumer Cyclical,Gambling,,6.0,13.57,2026-12-11,8.95,12.72,2.03,-2.93,,,,,,,,,,,,,keine Schätzungen
+PBHC,,84,76,71,Financial Services,Banks—Regional,,0.0,17.75,2026-12-11,4.02,15.29,2.88,-7.17,,,,,,,,,,,,,keine Schätzungen
+HAYW,,84,71,20,Industrials,Electrical Equipment & Parts,,54.8,16.27,2026-12-11,9.45,11.56,0.18,-6.01,,,,,,,,,,,,,keine Schätzungen
+VSAT,,84,85,94,Technology,Communication Equipment,,180.2,64.28,2026-12-11,-5.3,-4.43,3.39,-28.43,,,,,,,,,,,,,keine Schätzungen
+ADMA,,84,83,12,Healthcare,Biotechnology,,40.8,12.61,2026-12-11,4.71,20.7,-2.74,-38.13,,,,,,,,,,,,,keine Schätzungen
+MNDO,,84,84,36,Technology,Software—Application,,0.4,1.26,2026-12-11,17.54,20.19,0.78,-0.79,,,,,,,,,,,,,keine Schätzungen
+URI,,84,78,64,Industrials,Rental & Leasing Services,,614.4,1056.86,2026-12-11,-3.13,5.71,2.41,-11.68,,,,,,,,,,,,,keine Schätzungen
+CHKP,,84,57,24,Technology,Software—Infrastructure,,220.5,170.31,2026-12-11,12.28,22.59,-0.33,-14.19,,,,,,,,,,,,,keine Schätzungen
+YUMC,,84,60,25,Consumer Cyclical,Restaurants,,98.0,52.25,2026-12-11,9.85,13.52,-0.39,-7.65,,,,,,,,,,,,,keine Schätzungen
+RGEN,,84,79,88,Healthcare,Medical Instruments & Supplies,,197.0,171.47,2026-12-11,-1.53,15.71,2.05,-11.87,,,,,,,,,,,,,keine Schätzungen
+MRK,,84,88,91,Healthcare,Drug Manufacturers—General,,1472.1,139.17,2026-12-11,-3.13,7.22,1.92,-10.52,,,,,,,,,,,,,keine Schätzungen
+NSYS,,84,52,57,Technology,Electronic Components,,0.1,12.29,2026-12-11,10.05,-2.82,2.06,-30.41,,,,,,,,,,,,,keine Schätzungen
+DRI,,84,75,48,Consumer Cyclical,Restaurants,,221.7,231.92,2026-12-11,3.66,12.03,1.49,-5.26,,,,,,,,,,,,,keine Schätzungen
+RGCO,,84,65,33,Utilities,Utilities—Regulated Gas,,0.3,25.36,2026-12-11,12.87,14.15,0.52,-2.73,,,,,,,,,,,,,keine Schätzungen
+BGS,,83,30,11,Consumer Defensive,Packaged Foods,,8.4,4.24,2026-12-11,41.34,13.17,-1.88,-20.75,,,,,,,,,,,,,keine Schätzungen
+MYGN,,83,95,13,Healthcare,Diagnostics & Research,,11.2,5.28,2026-12-11,-2.52,12.79,1.58,-27.67,,,,,,,,,,,,,keine Schätzungen
+ASH,,83,86,77,Basic Materials,Specialty Chemicals,,69.5,71.7,2026-12-11,-1.01,10.97,1.78,-7.18,,,,,,,,,,,,,keine Schätzungen
+SBLK,,83,82,92,Industrials,Marine Shipping,,39.2,27.11,2026-12-11,-0.65,5.86,2.13,-13.42,,,,,,,,,,,,,keine Schätzungen
+TNET,,83,89,89,Industrials,Staffing & Employment Services,,20.7,60.79,2026-12-11,-8.28,10.54,3.37,-19.78,,,,,,,,,,,,,keine Schätzungen
+ARCB,,83,87,87,Industrials,Trucking,,29.8,126.39,2026-12-11,-3.63,-2.28,2.37,-26.91,,,,,,,,,,,,,keine Schätzungen
+CHE,,83,77,74,Healthcare,Medical Care Facilities,,82.1,519.6,2026-12-11,-2.19,9.32,2.06,-7.85,,,,,,,,,,,,,keine Schätzungen
+CNXN,,83,85,88,Technology,Electronics & Computer Distribution,,13.9,81.95,2026-12-11,-4.22,8.92,2.83,-13.72,,,,,,,,,,,,,keine Schätzungen
+COST,,83,73,32,Consumer Defensive,Discount Stores,,2427.9,1048.88,2026-12-11,3.28,9.47,1.33,-5.08,,,,,,,,,,,,,keine Schätzungen
+BMRN,,83,44,76,Healthcare,Biotechnology,,162.8,68.09,2026-12-11,14.61,15.6,0.76,-3.06,,,,,,,,,,,,,keine Schätzungen
+MO,,83,86,64,Consumer Defensive,Tobacco,,598.1,75.41,2026-12-11,0.26,8.6,2.05,-4.88,,,,,,,,,,,,,keine Schätzungen
+PANL,,83,88,80,Industrials,Marine Shipping,,3.9,8.64,2026-12-11,4.35,12.7,0.29,-8.09,,,,,,,,,,,,,keine Schätzungen
+RELL,,83,89,85,Technology,Electronic Components,,5.1,16.19,2026-12-11,-11.28,-1.65,2.55,-25.32,,,,,,,,,,,,,keine Schätzungen
+OMC,,83,79,55,Communication Services,Advertising Agencies,,227.2,89.95,2026-12-11,6.02,13.44,2.36,-5.24,,,,,,,,,,,,,keine Schätzungen
+BSET,,83,92,68,Consumer Cyclical,"Furnishings, Fixtures & Appliances",,1.1,18.38,2026-12-11,-12.1,5.29,2.91,-20.38,,,,,,,,,,,,,keine Schätzungen
+ENTG,,83,83,67,Technology,Semiconductor Equipment & Materials,,474.1,141.39,2026-12-11,-4.18,0.36,1.21,-23.04,,,,,,,,,,,,,keine Schätzungen
+OVID,,83,89,92,Healthcare,Biotechnology,,5.4,2.52,2026-12-11,2.0,0.44,4.17,-14.86,,,,,,,,,,,,,keine Schätzungen
+TREE,,83,46,4,Financial Services,Mortgage Finance,,10.9,40.17,2026-12-11,24.86,10.82,-1.46,-40.94,,,,,,,,,,,,,keine Schätzungen
+GSAT,,83,80,90,Communication Services,Telecom Services,,73.8,86.17,2026-12-11,1.68,8.22,3.45,-1.02,,,,,,,,,,,,,keine Schätzungen
+BEKE,,83,59,39,Real Estate,Real Estate Services,,84.6,19.16,2026-12-11,6.49,13.52,0.55,-2.19,,,,,,,,,,,,,keine Schätzungen
+STE,,83,68,29,Healthcare,Medical Devices,,186.2,251.33,2026-12-11,4.51,12.43,0.39,-5.39,,,,,,,,,,,,,keine Schätzungen
+EL,,83,86,55,Consumer Defensive,Household & Personal Products,,380.8,109.16,2026-12-11,2.37,20.34,0.12,-7.5,,,,,,,,,,,,,keine Schätzungen
+EXR,,83,76,46,Real Estate,REIT—Industrial,,192.8,157.63,2026-12-11,4.76,10.41,1.42,-2.57,,,,,,,,,,,,,keine Schätzungen
+UFI,,83,92,95,Consumer Cyclical,Textile Manufacturing,,0.6,5.22,2026-12-11,-10.56,-1.09,3.11,-35.48,,,,,,,,,,,,,keine Schätzungen
+MSCI,,83,80,35,Financial Services,Financial Data & Stock Exchanges,,359.5,640.46,2026-12-11,3.52,10.12,1.68,-4.72,,,,,,,,,,,,,keine Schätzungen
+NTAP,,83,92,93,Technology,Computer Hardware,,432.6,164.13,2026-12-11,-15.49,2.39,4.71,-31.38,,,,,,,,,,,,,keine Schätzungen
+FFIV,,83,51,87,Technology,Software—Infrastructure,,382.7,398.95,2026-12-11,4.14,7.08,1.91,-16.86,,,,,,,,,,,,,keine Schätzungen
+CUZ,,83,77,61,Real Estate,REIT—Office,,45.0,29.47,2026-12-11,1.83,8.05,2.31,-7.71,,,,,,,,,,,,,keine Schätzungen
+CUBE,,83,81,54,Real Estate,REIT—Industrial,,90.4,43.8,2026-12-11,3.51,10.12,1.92,-4.55,,,,,,,,,,,,,keine Schätzungen
+RDY,,83,74,22,Healthcare,Drug Manufacturers—Specialty & Generic,,39.4,14.71,2026-12-11,3.9,10.47,0.76,-6.19,,,,,,,,,,,,,keine Schätzungen
+TK,,83,80,91,Energy,Oil & Gas Midstream,,6.6,13.24,2026-12-11,-5.08,5.96,2.57,-14.91,,,,,,,,,,,,,keine Schätzungen
+IMAX,,83,80,87,Communication Services,Entertainment,,48.8,50.89,2026-12-11,2.31,14.09,2.59,-9.66,,,,,,,,,,,,,keine Schätzungen
+PSMT,,83,66,70,Consumer Defensive,Discount Stores,,39.9,180.81,2026-12-11,6.52,6.9,1.28,-8.28,,,,,,,,,,,,,keine Schätzungen
+MOH,,83,86,75,Healthcare,Healthcare Plans,,179.3,209.83,2026-12-11,1.18,9.59,3.13,-13.61,,,,,,,,,,,,,keine Schätzungen
+STN,,83,36,20,Industrials,Engineering & Construction,,31.6,89.47,2026-12-11,15.18,15.36,-0.88,-12.14,,,,,,,,,,,,,keine Schätzungen
+AAPL,,83,86,80,Technology,Consumer Electronics,,14972.0,338.65,2026-12-11,-2.07,9.75,2.76,-5.55,,,,,,,,,,,,,keine Schätzungen
+GIB,,83,73,36,Technology,Information Technology Services,,37.8,84.45,2026-12-11,6.1,16.91,0.8,-10.31,,,,,,,,,,,,,keine Schätzungen
+TDOC,,83,93,20,Healthcare,Health Information Services,,35.0,7.62,2026-12-11,2.96,10.48,4.56,-21.6,,,,,,,,,,,,,keine Schätzungen
+CHWY,,83,42,20,Consumer Cyclical,Internet Retail,,190.3,26.72,2026-12-11,26.45,19.68,-2.3,-21.8,,,,,,,,,,,,,keine Schätzungen
+GRVY,,82,60,67,Communication Services,Electronic Gaming & Multimedia,,1.9,71.96,2026-12-11,4.55,9.69,0.5,-4.26,,,,,,,,,,,,,keine Schätzungen
+LMT,,82,71,54,Industrials,Aerospace & Defense,,777.6,610.34,2026-12-11,5.36,9.25,-0.46,-8.11,,,,,,,,,,,,,keine Schätzungen
+GCBC,,82,91,89,Financial Services,Banks—Regional,,0.9,32.48,2026-12-11,-6.41,7.5,3.77,-10.96,,,,,,,,,,,,,keine Schätzungen
+RVSB,,82,85,57,Financial Services,Banks—Regional,,0.4,6.25,2026-12-11,0.72,11.41,2.05,-6.44,,,,,,,,,,,,,keine Schätzungen
+BCO,,82,60,45,Industrials,Security & Protection Services,,53.8,124.19,2026-12-11,10.12,14.35,-0.64,-7.75,,,,,,,,,,,,,keine Schätzungen
+YUM,,82,67,24,Consumer Cyclical,Restaurants,,341.5,169.13,2026-12-11,8.11,10.76,0.42,-0.01,,,,,,,,,,,,,keine Schätzungen
+TCI,,82,83,39,Real Estate,Real Estate Services,,0.6,47.02,2026-12-11,-0.81,14.6,-1.1,-20.18,,,,,,,,,,,,,keine Schätzungen
+PSN,,82,34,14,Industrials,Specialty Industrial Machinery,,56.2,60.37,2026-12-11,20.2,16.41,-2.18,-16.99,,,,,,,,,,,,,keine Schätzungen
+HMC,,82,72,70,Consumer Cyclical,Auto Manufacturers,,26.4,33.64,2026-12-11,-0.48,14.61,0.98,-7.23,,,,,,,,,,,,,keine Schätzungen
+SLAB,,82,80,81,Technology,Semiconductors,,92.9,224.76,2026-12-11,1.3,3.47,1.37,-0.2,,,,,,,,,,,,,keine Schätzungen
+BEP,,82,38,41,Utilities,Utilities—Renewable,,37.5,33.53,2026-12-11,11.43,6.25,0.71,-7.42,,,,,,,,,,,,,keine Schätzungen
+FAST,,82,84,62,Industrials,Industrial Distribution,,393.7,52.41,2026-12-11,-0.09,9.16,1.69,-5.65,,,,,,,,,,,,,keine Schätzungen
+RLGT,,82,85,77,Industrials,Integrated Freight & Logistics,,1.6,9.48,2026-12-11,1.56,10.16,2.76,-6.23,,,,,,,,,,,,,keine Schätzungen
+LSBK,,82,83,75,Financial Services,Banks—Regional,,0.7,18.38,2026-12-11,-0.31,9.08,2.01,-3.21,,,,,,,,,,,,,keine Schätzungen
+APPS,,82,81,98,Technology,Softwareâ€”Application,,27.4,7.57,2026-12-11,-12.41,-4.69,3.21,-47.39,,,,,,,,,,,,,keine Schätzungen
+BR,,82,74,32,Technology,Information Technology Services,,198.0,196.97,2026-12-11,9.2,20.38,0.56,-12.48,,,,,,,,,,,,,keine Schätzungen
+MMSI,,82,67,70,Healthcare,Medical Instruments & Supplies,,59.8,89.16,2026-12-11,1.68,14.77,0.64,-5.35,,,,,,,,,,,,,keine Schätzungen
+CAE,,82,58,26,Industrials,Aerospace & Defense,,17.2,29.29,2026-12-11,10.67,12.58,-0.94,-13.98,,,,,,,,,,,,,keine Schätzungen
+CR,,82,64,48,Industrials,Specialty Industrial Machinery,,84.9,219.09,2026-12-11,5.27,9.74,1.04,-4.55,,,,,,,,,,,,,keine Schätzungen
+CNNE,,82,83,60,Consumer Cyclical,Restaurants,,8.1,16.21,2026-12-11,-3.03,12.0,2.73,-11.28,,,,,,,,,,,,,keine Schätzungen
+CTS,,82,70,66,Technology,Electronic Components,,12.7,60.72,2026-12-11,3.44,4.17,0.81,-11.0,,,,,,,,,,,,,keine Schätzungen
+CME,,82,75,50,Financial Services,Financial Data & Stock Exchanges,,598.6,314.63,2026-12-11,4.38,12.4,0.82,-2.38,,,,,,,,,,,,,keine Schätzungen
+ZBRA,,82,67,89,Technology,Communication Equipment,,197.0,307.62,2026-12-11,-11.48,5.65,2.57,-21.32,,,,,,,,,,,,,keine Schätzungen
+ZBH,,82,74,50,Healthcare,Medical Devices,,223.4,106.69,2026-12-11,6.07,14.28,1.41,-3.39,,,,,,,,,,,,,keine Schätzungen
+ALTG,,82,32,30,Industrials,Rental & Leasing Services,,2.2,6.83,2026-12-11,8.19,6.11,-1.02,-17.71,,,,,,,,,,,,,keine Schätzungen
+SHIP,,82,85,95,Industrials,Marine Shipping,,5.0,15.66,2026-12-11,-0.54,2.89,2.79,-15.52,,,,,,,,,,,,,keine Schätzungen
+PPG,,82,73,38,Basic Materials,Specialty Chemicals,,204.2,120.52,2026-12-11,3.27,8.01,0.01,-6.13,,,,,,,,,,,,,keine Schätzungen
+BWFG,,82,91,86,Financial Services,Banks—Regional,,5.2,63.24,2026-12-11,-6.97,6.06,3.49,-13.44,,,,,,,,,,,,,keine Schätzungen
+BME,,82,80,74,Financial Services,Asset Management,,2.0,44.67,2026-12-11,0.46,9.83,1.65,-4.12,,,,,,,,,,,,,keine Schätzungen
+SBRA,,82,62,63,Real Estate,REIT—Healthcare Facilities,,53.1,21.76,2026-12-11,8.08,10.44,1.33,-2.29,,,,,,,,,,,,,keine Schätzungen
+AEO,,82,86,13,Consumer Cyclical,Apparel Retail,,98.2,19.62,2026-12-11,-1.33,10.66,-1.38,-28.58,,,,,,,,,,,,,keine Schätzungen
+PENN,,82,73,43,Consumer Cyclical,Resorts & Casinos,,47.8,18.91,2026-12-11,11.65,7.9,3.27,-14.28,,,,,,,,,,,,,keine Schätzungen
+ALLT,,82,42,52,Technology,Softwareâ€”Infrastructure,,4.4,9.05,2026-12-11,5.68,15.94,-1.57,-21.3,,,,,,,,,,,,,keine Schätzungen
+ATR,,82,74,46,Consumer Cyclical,Packaging & Containers,,71.3,138.65,2026-12-11,2.96,8.66,0.56,-5.26,,,,,,,,,,,,,keine Schätzungen
+BRKR,,82,90,91,Healthcare,Medical Devices,,132.9,53.77,2026-12-11,-9.27,2.34,3.69,-19.19,,,,,,,,,,,,,keine Schätzungen
+PSA,,82,74,53,Real Estate,REIT—Industrial,,296.8,330.56,2026-12-11,3.66,8.04,1.63,-3.56,,,,,,,,,,,,,keine Schätzungen
+FSV,,82,68,22,Real Estate,Real Estate Services,,24.1,158.3,2026-12-11,7.06,11.85,0.17,-3.47,,,,,,,,,,,,,keine Schätzungen
+BEN,,82,87,82,Financial Services,Asset Management,,126.1,31.72,2026-12-11,-3.98,2.62,2.51,-12.62,,,,,,,,,,,,,keine Schätzungen
+CL,,81,73,52,Consumer Defensive,Household & Personal Products,,500.4,96.65,2026-12-11,1.37,7.49,0.66,-4.3,,,,,,,,,,,,,keine Schätzungen
+RSG,,81,81,48,Industrials,Waste Management,,327.4,245.81,2026-12-11,2.38,11.54,1.47,-3.82,,,,,,,,,,,,,keine Schätzungen
+SJT,,81,73,9,Energy,Oil & Gas E&P,,1.2,4.2,2026-12-11,3.42,11.23,-2.59,-32.04,,,,,,,,,,,,,keine Schätzungen
+FTV,,81,80,40,Technology,Scientific & Technical Instruments,,171.4,63.91,2026-12-11,0.71,6.49,1.52,-6.61,,,,,,,,,,,,,keine Schätzungen
+BBCP,,81,92,75,Industrials,Engineering & Construction,,1.0,9.73,2026-12-11,0.53,7.66,3.77,-18.17,,,,,,,,,,,,,keine Schätzungen
+PPIH,,81,53,56,Industrials,Building Products & Equipment,,2.3,32.63,2026-12-11,12.53,12.22,-1.33,-7.54,,,,,,,,,,,,,keine Schätzungen
+DNLI,,81,39,60,Healthcare,Biotechnology,,35.0,22.76,2026-12-11,14.89,7.07,0.08,-16.35,,,,,,,,,,,,,keine Schätzungen
+KMDA,,81,68,77,Healthcare,Drug Manufacturers—Specialty & Generic,,0.8,8.55,2026-12-11,7.28,10.46,0.58,-8.26,,,,,,,,,,,,,keine Schätzungen
+TX,,81,74,91,Basic Materials,Steel,,26.8,51.24,2026-12-11,-2.19,7.81,1.83,-12.58,,,,,,,,,,,,,keine Schätzungen
+GRMN,,81,81,77,Technology,Scientific & Technical Instruments,,223.4,275.48,2026-12-11,-2.16,5.35,2.53,-11.36,,,,,,,,,,,,,keine Schätzungen
+TXRH,,81,54,38,Consumer Cyclical,Restaurants,,203.6,189.69,2026-12-11,6.2,6.7,0.38,-10.78,,,,,,,,,,,,,keine Schätzungen
+ASO,,81,93,36,Consumer Cyclical,Specialty Retail,,100.1,58.98,2026-12-11,-6.27,9.29,1.8,-20.17,,,,,,,,,,,,,keine Schätzungen
+JJSF,,81,69,36,Consumer Defensive,Packaged Foods,,20.0,92.22,2026-12-11,5.57,13.83,1.2,-7.06,,,,,,,,,,,,,keine Schätzungen
+TAC,,81,53,28,Utilities,Utilities—Independent Power Producers,,20.0,14.14,2026-12-11,7.66,9.72,0.39,-5.04,,,,,,,,,,,,,keine Schätzungen
+MATX,,81,88,94,Industrials,Marine Shipping,,70.2,199.28,2026-12-11,-7.28,0.35,1.91,-16.33,,,,,,,,,,,,,keine Schätzungen
+DHC,,81,66,84,Real Estate,REIT—Healthcare Facilities,,12.5,7.84,2026-12-11,4.62,-1.31,1.47,-18.56,,,,,,,,,,,,,keine Schätzungen
+STOK,,81,29,36,Healthcare,Biotechnology,,31.8,34.5,2026-12-11,21.32,11.99,-0.01,-10.04,,,,,,,,,,,,,keine Schätzungen
+CBNK,,81,89,70,Financial Services,Banks—Regional,,5.1,36.6,2026-12-11,-9.55,4.3,2.63,-16.12,,,,,,,,,,,,,keine Schätzungen
+MGRC,,81,76,39,Industrials,Rental & Leasing Services,,40.6,123.37,2026-12-11,1.79,7.44,0.84,-7.18,,,,,,,,,,,,,keine Schätzungen
+IMVT,,81,76,92,Healthcare,Biotechnology,,42.7,34.34,2026-12-11,6.17,3.39,2.81,-23.62,,,,,,,,,,,,,keine Schätzungen
+PSO,,81,83,69,Communication Services,Publishing,,13.1,16.54,2026-12-11,-3.85,5.86,3.07,-10.06,,,,,,,,,,,,,keine Schätzungen
+OTLY,,81,10,77,Consumer Defensive,Beverages—Non-Alcoholic,,5.8,12.33,2026-12-11,14.66,10.09,0.28,-23.32,,,,,,,,,,,,,keine Schätzungen
+TSN,,81,54,30,Consumer Defensive,Farm Products,,228.9,62.74,2026-12-11,7.44,7.43,0.12,-6.34,,,,,,,,,,,,,keine Schätzungen
+RS,,81,84,79,Basic Materials,Steel,,131.6,390.54,2026-12-11,-6.27,2.97,2.24,-12.58,,,,,,,,,,,,,keine Schätzungen
+EGBN,,81,94,73,Financial Services,Banks—Regional,,13.3,29.11,2026-12-11,-8.05,3.64,2.13,-15.48,,,,,,,,,,,,,keine Schätzungen
+LTC,,81,79,79,Real Estate,REIT—Healthcare Facilities,,28.7,42.65,2026-12-11,-0.9,7.95,1.57,-7.53,,,,,,,,,,,,,keine Schätzungen
+WAB,,81,77,76,Industrials,Railroads,,286.8,285.99,2026-12-11,-0.74,4.28,1.51,-6.28,,,,,,,,,,,,,keine Schätzungen
+AFCG,,81,77,59,Real Estate,REITâ€”Specialty,,0.2,3.45,2026-12-11,6.52,12.94,4.25,-5.25,,,,,,,,,,,,,keine Schätzungen
+COR,,81,71,51,Real Estate,REIT—Office,,447.2,361.72,2026-12-11,6.16,14.85,-0.13,-2.34,,,,,,,,,,,,,keine Schätzungen
+ENSG,,81,53,50,Healthcare,Medical Care Facilities,,67.5,196.19,2026-12-11,8.25,8.67,-0.71,-9.0,,,,,,,,,,,,,keine Schätzungen
+BFLY,,81,97,98,Healthcare,Medical Devices,,31.2,5.56,2026-12-11,-17.78,-12.92,4.01,-44.01,,,,,,,,,,,,,keine Schätzungen
+FRAF,,81,88,72,Financial Services,Banks—Regional,,3.8,64.43,2026-12-11,-3.1,6.91,3.12,-10.62,,,,,,,,,,,,,keine Schätzungen
+BOLT,,81,95,10,Healthcare,Biotechnology,,2.0,5.1,2026-12-11,-2.39,13.28,0.1,-28.07,,,,,,,,,,,,,keine Schätzungen
+HR,,81,62,47,Real Estate,REIT—Healthcare Facilities,,99.2,20.4,2026-12-11,9.0,8.56,1.81,-4.38,,,,,,,,,,,,,keine Schätzungen
+BMI,,81,73,18,Industrials,Electrical Equipment & Parts,,69.2,158.4,2026-12-11,5.94,14.63,0.68,-13.28,,,,,,,,,,,,,keine Schätzungen
+ECL,,81,74,49,Basic Materials,Specialty Chemicals,,438.8,303.04,2026-12-11,1.54,9.26,0.46,-3.8,,,,,,,,,,,,,keine Schätzungen
+MSM,,81,77,81,Industrials,Industrial Distribution,,109.0,114.69,2026-12-11,-3.85,2.59,2.15,-13.0,,,,,,,,,,,,,keine Schätzungen
+NBIX,,81,77,49,Healthcare,Biotechnology,,245.3,166.64,2026-12-11,7.25,9.68,2.15,-10.17,,,,,,,,,,,,,keine Schätzungen
+APA,,80,94,93,Energy,Oil & Gas E&P,,249.9,39.98,2026-12-11,-14.3,-0.25,4.79,-24.31,,,,,,,,,,,,,keine Schätzungen
+ED,,80,74,53,Utilities,Utilities—Regulated Electric,,305.3,116.56,2026-12-11,1.29,6.76,1.2,-4.22,,,,,,,,,,,,,keine Schätzungen
+POOL,,80,61,12,Consumer Cyclical,Leisure,,140.0,212.08,2026-12-11,7.38,9.02,-1.38,-19.84,,,,,,,,,,,,,keine Schätzungen
+THG,,80,88,81,Financial Services,Insurance—Property & Casualty,,62.7,225.06,2026-12-11,-5.46,7.39,3.52,-10.35,,,,,,,,,,,,,keine Schätzungen
+GE,,80,57,41,Industrials,Specialty Industrial Machinery,,1470.5,346.19,2026-12-11,8.67,6.86,0.29,-9.05,,,,,,,,,,,,,keine Schätzungen
+VIR,,80,96,92,Healthcare,Biotechnology,,26.8,10.0,2026-12-11,-6.95,0.49,2.04,-26.71,,,,,,,,,,,,,keine Schätzungen
+PLUS,,80,75,69,Technology,Software—Application,,21.0,96.97,2026-12-11,1.91,11.52,1.79,-6.76,,,,,,,,,,,,,keine Schätzungen
+OSCR,,80,96,95,Healthcare,Healthcare Plans,,155.5,23.98,2026-12-11,-20.11,-6.54,5.37,-31.86,,,,,,,,,,,,,keine Schätzungen
+BSVN,,80,89,79,Financial Services,Banks—Regional,,2.2,52.21,2026-12-11,-8.05,6.31,2.6,-12.44,,,,,,,,,,,,,keine Schätzungen
+HPQ,,80,85,92,Technology,Computer Hardware,,408.4,28.39,2026-12-11,-5.76,11.2,4.73,-19.18,,,,,,,,,,,,,keine Schätzungen
+SIG,,80,92,69,Consumer Cyclical,Luxury Goods,,98.5,102.9,2026-12-11,-6.81,9.58,1.26,-19.86,,,,,,,,,,,,,keine Schätzungen
+GPN,,80,76,73,Industrials,Specialty Business Services,,274.7,86.78,2026-12-11,-2.45,9.48,2.38,-14.35,,,,,,,,,,,,,keine Schätzungen
+FERG,,80,62,30,Industrials,Industrial Distribution,,328.3,248.33,2026-12-11,3.09,5.55,-0.08,-6.2,,,,,,,,,,,,,keine Schätzungen
+UEIC,,80,97,89,Technology,Consumer Electronics,,0.5,4.55,2026-12-11,-14.83,0.41,3.28,-33.58,,,,,,,,,,,,,keine Schätzungen
+ESLT,,80,68,68,Industrials,Aerospace & Defense,,63.1,791.51,2026-12-11,10.26,0.93,0.08,-21.66,,,,,,,,,,,,,keine Schätzungen
+PBA,,80,74,69,Energy,Oil & Gas Midstream,,48.1,49.68,2026-12-11,0.51,5.75,1.85,-4.99,,,,,,,,,,,,,keine Schätzungen
+MYPS,,80,34,16,Communication Services,Electronic Gaming & Multimedia,,0.4,5.97,2026-12-11,27.65,16.78,-0.1,-27.72,,,,,,,,,,,,,keine Schätzungen
+JLL,,80,76,60,Real Estate,Real Estate Services,,168.3,361.32,2026-12-11,5.28,9.7,1.26,-8.01,,,,,,,,,,,,,keine Schätzungen
+ATHM,,80,60,54,Communication Services,Internet Content & Information,,8.1,22.59,2026-12-11,7.23,14.44,0.56,-3.83,,,,,,,,,,,,,keine Schätzungen
+WING,,80,67,3,Consumer Cyclical,Restaurants,,174.0,158.85,2026-12-11,9.95,7.66,-6.45,-43.7,,,,,,,,,,,,,keine Schätzungen
+KIM,,80,76,47,Real Estate,REIT—Retail,,162.7,24.91,2026-12-11,3.15,5.86,1.73,-3.39,,,,,,,,,,,,,keine Schätzungen
+ANAB,,80,80,96,Healthcare,Biotechnology,,19.9,51.24,2026-12-11,5.76,-2.6,2.89,-26.6,,,,,,,,,,,,,keine Schätzungen
+OLLI,,80,64,14,Consumer Defensive,Discount Stores,,149.6,98.26,2026-12-11,6.95,16.2,-1.84,-17.78,,,,,,,,,,,,,keine Schätzungen
+MEDP,,80,89,82,Healthcare,Diagnostics & Research,,177.4,600.01,2026-12-11,-5.59,9.99,2.59,-13.38,,,,,,,,,,,,,keine Schätzungen
+FOXA,,80,57,67,Communication Services,Broadcasting,,453.4,70.47,2026-12-11,6.95,13.01,0.99,-6.55,,,,,,,,,,,,,keine Schätzungen
+VTSI,,80,17,10,Industrials,Aerospace & Defense,,1.4,3.96,2026-12-11,21.0,14.05,-0.77,-21.12,,,,,,,,,,,,,keine Schätzungen
+NTRA,,80,92,96,Healthcare,Diagnostics & Research,,669.7,284.15,2026-12-11,-19.44,1.64,3.18,-34.83,,,,,,,,,,,,,keine Schätzungen
+SEIC,,80,82,79,Financial Services,Asset Management,,73.7,101.58,2026-12-11,-3.47,5.81,2.45,-9.0,,,,,,,,,,,,,keine Schätzungen
+MIDD,,80,80,25,Industrials,Specialty Industrial Machinery,,61.6,130.44,2026-12-11,5.75,7.48,0.47,-9.52,,,,,,,,,,,,,keine Schätzungen
+FOX,,80,56,67,Communication Services,Broadcasting,,58.0,63.19,2026-12-11,7.33,13.05,0.86,-5.78,,,,,,,,,,,,,keine Schätzungen
+NOMD,,80,63,43,Consumer Defensive,Packaged Foods,,13.0,11.68,2026-12-11,0.46,9.89,-0.25,-6.11,,,,,,,,,,,,,keine Schätzungen
+CWT,,80,67,59,Utilities,Utilities—Regulated Water,,19.9,50.36,2026-12-11,4.19,7.59,1.23,-2.69,,,,,,,,,,,,,keine Schätzungen
+APG,,80,55,27,Industrials,Engineering & Construction,,136.7,43.94,2026-12-11,2.71,4.43,0.2,-11.05,,,,,,,,,,,,,keine Schätzungen
+TCMD,,80,69,40,Healthcare,Medical Devices,,5.9,28.08,2026-12-11,11.49,9.76,-0.47,-15.04,,,,,,,,,,,,,keine Schätzungen
+ADUS,,80,75,71,Healthcare,Medical Care Facilities,,24.6,120.15,2026-12-11,-0.33,10.86,1.18,-6.09,,,,,,,,,,,,,keine Schätzungen
+FLNT,,80,72,88,Communication Services,Advertising Agencies,,0.3,3.2,2026-12-11,1.46,-1.6,-0.25,-25.06,,,,,,,,,,,,,keine Schätzungen
+SPNT,,80,84,71,Financial Services,Insurance—Reinsurance,,24.7,25.56,2026-12-11,-1.55,6.94,2.49,-6.65,,,,,,,,,,,,,keine Schätzungen
+VNO,,80,58,44,Real Estate,REIT—Office,,56.6,36.57,2026-12-11,6.01,7.66,1.45,-10.61,,,,,,,,,,,,,keine Schätzungen
+AIN,,80,81,50,Consumer Cyclical,Textile Manufacturing,,14.9,64.98,2026-12-11,-0.09,3.35,1.51,-14.39,,,,,,,,,,,,,keine Schätzungen
+ISRG,,47,51,19,Healthcare,Medical Instruments & Supplies,,1012.1,402.67,2026-12-11,-6.3,-4.66,-1.71,-32.08,,,,,,,,,,,,,keine Schätzungen
+C,,36,60,66,Financial Services,Banks—Diversified,,1230.4,107.68,2026-12-11,-10.62,-14.41,0.12,-25.3,,,,,,,,,,,,,keine Schätzungen
