@@ -22,6 +22,11 @@ jobs:
           python -m pip install -r requirements.txt
           python relative-strength.py true false
 
+      - name: Fundamentals für RS-Top-Titel
+        continue-on-error: true      # RS-Liste wird auch committet, wenn Yahoo hier ausfällt
+        timeout-minutes: 60
+        run: python rs_fundamentals.py
+
       - name: Commit output
         run: |
           git config user.name "CI"
