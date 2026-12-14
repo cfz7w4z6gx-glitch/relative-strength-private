@@ -78,6 +78,55 @@ def get_ci(row, *names):
     return None
 
 
+def load_prices_yahoo(tickers):
+    """Kursdaten selbst laden, wenn data/price_history.json fehlt (eigener Workflow)."""
+    out = {}
+    start = (pd.Timestamp.today() - pd.Timedelta(days=430)).date().isoformat()
+    for i in range(0, len(tickers), 100):
+        chunk = tickers[i:i + 100]
+        yt = [t.replace(".", "-") for t in chunk]
+        try:
+            df = yf.download(yt, start=start, auto_adjust=True, group_by="ticker",
+                             progress=False, threads=True)
+        except Exception as e:  # noqa: BLE001
+            print(f"  Kursdaten {i}-{i + len(chunk)}: {type(e).__name__}")
+            continue
+        for t, y in zip(chunk, yt):
+            try:
+                sub = df[y].dropna(subset=["Close"])
+            except KeyError:
+                continue
+            out[t] = {"candles": [
+                {"close": float(c), "volume": float(v), "datetime": int(ts.timestamp())}
+                for ts, c, v in zip(sub.index, sub["Close"], sub["Volume"])
+            ]}
+        time.sleep(2)
+    return out
+
+
+def warm_up(max_tries=6):
+    """Yahoo verlangt für quoteSummary ein Crumb; nach vielen Abfragen gibt es 429.
+    Warten, bis ein Test-Abruf wieder Daten liefert."""
+    for attempt in range(max_tries):
+        try:
+            if yf.Ticker("AAPL").info.get("marketCap"):
+                print(f"Yahoo-Zugriff ok (Versuch {attempt + 1})")
+                return True
+        except Exception as e:  # noqa: BLE001
+            print(f"Warm-up {attempt + 1}: {type(e).__name__}")
+        wait = 60 * (attempt + 1)
+        print(f"Kein Zugriff auf Yahoo-Fundamentaldaten, warte {wait}s")
+        time.sleep(wait)
+        try:  # neues Crumb erzwingen
+            from yfinance.data import YfData
+            yd = YfData()
+            yd._crumb = None
+            yd._cookie = None
+        except Exception:  # noqa: BLE001
+            pass
+    return False
+
+
 def fundamentals(ticker):
     t = yf.Ticker(ticker.replace(".", "-"))
     out = {}
@@ -135,12 +184,16 @@ def main():
     sel = rs[(rs["Percentile"] >= min_pct) | (rs["Ticker"].isin(extra))]
     print(f"Fundamentals für {len(sel)} Titel (Perzentil >= {min_pct} + {len(extra)} Zusatz-Ticker)")
 
-    prices = {}
+    if not warm_up():
+        print("FEHLER: Yahoo liefert keine Fundamentaldaten (Crumb/Rate-Limit)")
+        sys.exit(1)
+
     if os.path.exists(PRICE_FILE):
         with open(PRICE_FILE, encoding="utf-8") as fp:
             prices = json.load(fp)
     else:
-        print("WARNUNG: data/price_history.json fehlt – Technik-Spalten bleiben leer")
+        print("data/price_history.json fehlt – lade Kursdaten selbst")
+        prices = load_prices_yahoo(sel["Ticker"].tolist())
 
     rows = []
     start = time.time()

@@ -1,0 +1,41 @@
+name: RS Fundamentals
+
+on:
+  workflow_dispatch:
+  workflow_run:                # startet nach dem RS-Screener, mit Abstand zu dessen Yahoo-Abfragen
+    workflows: ["RS Screener"]
+    types: [completed]
+
+jobs:
+  fundamentals:
+    if: ${{ github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Abstand zu den RS-Abfragen
+        if: ${{ github.event_name == 'workflow_run' }}
+        run: sleep 900
+
+      - name: Fundamentals laden
+        run: |
+          python -m pip install -r requirements.txt
+          python rs_fundamentals.py
+
+      - name: Commit output
+        run: |
+          git config user.name "CI"
+          git config user.email "ci@github.com"
+          git pull --rebase
+          git add -f output/rs_fundamentals.csv
+          git commit -m "Fundamentals update $(date -u +%F)" || echo "nothing to commit"
+          git push
