@@ -242,13 +242,20 @@ def main():
     name, cash = regime_name(total)
     today = date.today().isoformat()
     df.insert(0, "Datum", today)
+    missing = df.loc[df.Status != "ok", "Indikator"].tolist()
+    if missing:
+        detail = (f"UNVOLLSTÄNDIG: {6 - len(missing)} von 6 Indikatoren berechnet, Teilsumme {total}; "
+                  f"fehlend: {', '.join(missing)} – vor der Regime-Einstufung manuell ergänzen")
+    else:
+        detail = f"Regime {name}, Cash-Ziel {cash}"
     summary = {"Datum": today, "Indikator": "SUMME", "Score": total, "Wert": None,
-               "Detail": f"Regime {name}, Cash-Ziel {cash}", "Status": "ok" if (df.Status == "ok").all() else "unvollständig"}
+               "Detail": detail, "Status": "ok" if not missing else "unvollständig"}
     df = pd.concat([df, pd.DataFrame([summary])], ignore_index=True)
     df.to_csv(OUT, index=False)
     print(df.to_string(index=False))
 
-    hist_row = {"Datum": today, **{r["Indikator"]: r["Score"] for r in rows}, "Summe": total, "Regime": name}
+    hist_row = {"Datum": today, **{r["Indikator"]: (r["Score"] if r["Status"] == "ok" else None) for r in rows},
+                "Summe": total, "Regime": name if not missing else "unvollständig"}
     h = pd.read_csv(HIST) if os.path.exists(HIST) else pd.DataFrame()
     h = pd.concat([h[h.get("Datum", pd.Series(dtype=str)) != today] if len(h) else h,
                    pd.DataFrame([hist_row])], ignore_index=True)
