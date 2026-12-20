@@ -20,6 +20,7 @@ Fehlende Daten zählen 0 und stehen in der Spalte Status.
 """
 
 import io
+import json
 import os
 import sys
 import time
@@ -36,7 +37,28 @@ HIST = os.path.join(DIR, "output", "regime_history.csv")
 UA = {"User-Agent": "Mozilla/5.0 (regime research; github.com/cfz7w4z6gx-glitch)"}
 
 
+
+def fred_api(series_id, start):
+    """Offizielle FRED-API (kostenloser Schlüssel, Secret FRED_API_KEY)."""
+    key = os.environ.get("FRED_API_KEY", "").strip()
+    if not key:
+        return None
+    url = (f"https://api.stlouisfed.org/fred/series/observations?series_id={series_id}"
+           f"&observation_start={start}&api_key={key}&file_type=json")
+    with urllib.request.urlopen(url, timeout=40) as r:
+        obs = json.loads(r.read())["observations"]
+    s = pd.Series({pd.Timestamp(o["date"]): pd.to_numeric(o["value"], errors="coerce") for o in obs})
+    return s.dropna()
+
+
 def fred(series_id, start="2015-01-01"):
+    if os.environ.get("FRED_API_KEY"):
+        for k in range(3):
+            try:
+                return fred_api(series_id, start)
+            except Exception as e:  # noqa: BLE001
+                print(f"FRED-API {series_id} Versuch {k + 1}: {e}")
+                time.sleep(3 * (k + 1))
     url = f"https://fred.stlouisfed.org/graph/fredgraph.csv?id={series_id}&cosd={start}"
     for i in range(4):
         try:

@@ -14,6 +14,8 @@ jobs:
           python-version: "3.11"
       - run: python -m pip install -r requirements.txt
       - run: python research/regime_backtest.py
+        env:
+          FRED_API_KEY: ${{ secrets.FRED_API_KEY }}
       - run: |
           git config user.name "CI"; git config user.email "ci@github.com"
           git add -f research/regime_backtest.csv research/regime_backtest_summary.md

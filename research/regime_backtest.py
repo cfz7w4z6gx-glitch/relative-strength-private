@@ -15,6 +15,8 @@ Exposure je Regime = Mitte der Cash-Spanne aus 2.1; Cash verzinst mit 3M-T-Bill.
 """
 
 import io
+import os
+import json
 import time
 import urllib.request
 
@@ -26,7 +28,28 @@ UA = {"User-Agent": "Mozilla/5.0 (regime backtest; github.com/cfz7w4z6gx-glitch)
 START = "2004-01-01"
 
 
+
+def fred_api(series_id, start):
+    """Offizielle FRED-API (kostenloser Schlüssel, Secret FRED_API_KEY)."""
+    key = os.environ.get("FRED_API_KEY", "").strip()
+    if not key:
+        return None
+    url = (f"https://api.stlouisfed.org/fred/series/observations?series_id={series_id}"
+           f"&observation_start={start}&api_key={key}&file_type=json")
+    with urllib.request.urlopen(url, timeout=40) as r:
+        obs = json.loads(r.read())["observations"]
+    s = pd.Series({pd.Timestamp(o["date"]): pd.to_numeric(o["value"], errors="coerce") for o in obs})
+    return s.dropna()
+
+
 def fred(sid):
+    if os.environ.get("FRED_API_KEY"):
+        for k in range(3):
+            try:
+                return fred_api(sid, "2000-01-01")
+            except Exception as e:  # noqa: BLE001
+                print(f"FRED-API {sid} Versuch {k + 1}: {e}")
+                time.sleep(3 * (k + 1))
     url = f"https://fred.stlouisfed.org/graph/fredgraph.csv?id={sid}&cosd=2000-01-01"
     for i in range(4):
         try:
