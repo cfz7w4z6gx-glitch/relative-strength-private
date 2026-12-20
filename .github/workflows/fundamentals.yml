@@ -43,7 +43,7 @@ jobs:
         run: |
           git config user.name "CI"
           git config user.email "ci@github.com"
-          for f in output/rs_fundamentals.csv output/regime.csv output/regime_history.csv; do [ -f "$f" ] && git add -f "$f"; done
+          for f in output/rs_fundamentals.csv output/regime.csv output/regime_history.csv; do if [ -f "$f" ]; then git add -f "$f"; fi; done
           git commit -m "Fundamentals + Regime update $(date -u +%F)" || echo "nothing to commit"
           git pull --rebase
           git push
