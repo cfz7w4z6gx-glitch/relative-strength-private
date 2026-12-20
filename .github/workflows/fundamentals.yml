@@ -26,16 +26,24 @@ jobs:
         if: ${{ github.event_name == 'workflow_run' }}
         run: sleep 900
 
+      - name: Abhängigkeiten
+        run: python -m pip install -r requirements.txt
+
       - name: Fundamentals laden
-        run: |
-          python -m pip install -r requirements.txt
-          python rs_fundamentals.py
+        env:
+          FMP_API_KEY: ${{ secrets.FMP_API_KEY }}
+        run: python rs_fundamentals.py
+
+      - name: Regime-Indikatoren
+        if: ${{ always() }}
+        run: python regime.py
 
       - name: Commit output
+        if: ${{ always() }}
         run: |
           git config user.name "CI"
           git config user.email "ci@github.com"
-          git add -f output/rs_fundamentals.csv
-          git commit -m "Fundamentals update $(date -u +%F)" || echo "nothing to commit"
+          for f in output/rs_fundamentals.csv output/regime.csv output/regime_history.csv; do [ -f "$f" ] && git add -f "$f"; done
+          git commit -m "Fundamentals + Regime update $(date -u +%F)" || echo "nothing to commit"
           git pull --rebase
           git push

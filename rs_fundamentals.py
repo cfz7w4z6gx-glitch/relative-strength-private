@@ -64,7 +64,49 @@ def technicals(candles):
         "PctVsSMA200": pct(last, sma200.iloc[-1]),
         "SMA200Slope20d_Pct": pct(sma200.iloc[-1], sma200.iloc[-21]) if len(sma200) > 220 else None,
         "PctFrom52wHigh": pct(last, close.tail(252).max()),
+        "SMA50": round(sma50.iloc[-1], 2) if not pd.isna(sma50.iloc[-1]) else None,
+        "SMA200": round(sma200.iloc[-1], 2) if not pd.isna(sma200.iloc[-1]) else None,
+        "Below50Streak": streak(close < sma50),
+        "Below200Streak": streak(close < sma200),
     }
+    return out
+
+
+def streak(mask):
+    """Zahl der letzten Schlusskurse in Folge, für die mask wahr ist."""
+    n = 0
+    for v in reversed(mask.tolist()):
+        if not v:
+            break
+        n += 1
+    return n
+
+
+FMP_KEY = os.environ.get("FMP_API_KEY", "").strip()
+
+
+def fmp_estimates(ticker):
+    """Konsens-EPS laufendes und nächstes Geschäftsjahr von FMP (optional, Free-Plan)."""
+    if not FMP_KEY:
+        return {}
+    import urllib.request
+    url = (f"https://financialmodelingprep.com/stable/analyst-estimates?symbol={ticker}"
+           f"&period=annual&limit=4&apikey={FMP_KEY}")
+    try:
+        with urllib.request.urlopen(url, timeout=20) as r:
+            data = json.loads(r.read())
+    except Exception as e:  # noqa: BLE001
+        return {"FMPStatus": type(e).__name__}
+    if not isinstance(data, list) or not data:
+        return {"FMPStatus": "keine Daten"}
+    today = pd.Timestamp.today()
+    rows = sorted((d for d in data if d.get("date")), key=lambda d: d["date"])
+    future = [d for d in rows if pd.Timestamp(d["date"]) >= today - pd.Timedelta(days=60)]
+    out = {"FMPStatus": "ok"}
+    for d, tag in zip(future[:2], ("CY", "NY")):
+        eps = d.get("epsAvg") or d.get("estimatedEpsAvg")
+        out[f"FMP_EPS{tag}"] = round(float(eps), 2) if eps is not None else None
+        out[f"FMP_FY{tag}"] = d["date"][:10]
     return out
 
 
@@ -170,6 +212,15 @@ def fundamentals(ticker):
     except Exception as e:  # noqa: BLE001
         status.append(f"estimates:{type(e).__name__}")
 
+    try:
+        cal = t.calendar or {}
+        ed = cal.get("Earnings Date") if isinstance(cal, dict) else None
+        if ed:
+            ed = ed[0] if isinstance(ed, (list, tuple)) else ed
+            out["NextEarnings"] = pd.Timestamp(ed).date().isoformat()
+    except Exception as e:  # noqa: BLE001
+        status.append(f"calendar:{type(e).__name__}")
+
     out["Status"] = ";".join(status) or "ok"
     return out
 
@@ -179,9 +230,12 @@ def main():
     min_pct = int(cfg.get("FUNDAMENTALS_MIN_PERCENTILE", 80))
     extra = [s.strip().upper() for s in cfg.get("FUNDAMENTALS_EXTRA_TICKERS", []) or []]
     pause = float(cfg.get("FUNDAMENTALS_PAUSE_SECONDS", 0.4))
+    fmp_limit = int(cfg.get("FMP_MAX_TICKERS", 150))
 
     rs = pd.read_csv(RS_FILE)
     sel = rs[(rs["Percentile"] >= min_pct) | (rs["Ticker"].isin(extra))]
+    # Zusatz-Ticker zuerst, dann nach Perzentil: FMP-Kontingent geht an die wichtigsten Titel
+    sel = sel.assign(_x=~sel["Ticker"].isin(extra)).sort_values(["_x", "Percentile"], ascending=[True, False]).drop(columns="_x")
     print(f"Fundamentals für {len(sel)} Titel (Perzentil >= {min_pct} + {len(extra)} Zusatz-Ticker)")
 
     if not warm_up():
@@ -214,6 +268,10 @@ def main():
                 break
             time.sleep(5 * (attempt + 1))
         row.update(f)
+        if FMP_KEY and (tk in extra or i <= fmp_limit):
+            row.update(fmp_estimates(tk))
+            if row.get("FMP_EPSNY") and row.get("EPSNY"):
+                row["FMPvsYahooNY_Pct"] = pct(row["FMP_EPSNY"], row["EPSNY"])
         rows.append(row)
         if i % 50 == 0:
             print(f"  {i}/{len(sel)} ({time.time() - start:.0f}s)")
@@ -224,7 +282,9 @@ def main():
         "MarketCap_B", "AvgDollarVol50_M", "Close", "PriceDate", "PctVsSMA50", "PctVsSMA200",
         "SMA200Slope20d_Pct", "PctFrom52wHigh", "ForwardPE", "EPSCY", "EPSNY",
         "EPSGrowthCY_Pct", "EPSGrowthNY_Pct", "EPSRevCY_30d_Pct", "EPSRevCY_90d_Pct",
-        "EPSRevNY_30d_Pct", "EPSRevNY_90d_Pct", "Up30d", "Down30d", "Analysts", "Status",
+        "EPSRevNY_30d_Pct", "EPSRevNY_90d_Pct", "Up30d", "Down30d", "Analysts",
+        "SMA50", "SMA200", "Below50Streak", "Below200Streak", "NextEarnings",
+        "FMP_FYCY", "FMP_EPSCY", "FMP_FYNY", "FMP_EPSNY", "FMPvsYahooNY_Pct", "FMPStatus", "Status",
     ]
     df = pd.DataFrame(rows).reindex(columns=cols)
     df.to_csv(OUT_FILE, index=False)
