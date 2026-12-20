@@ -1,0 +1,8 @@
+Datum,Indikator,Score,Wert,Detail,Status
+2026-12-20,Fed-Kurs,0,,,FRED DFEDTARU fehlt
+2026-12-20,Netto-Liquidität,0,,,FRED-Reihe fehlt
+2026-12-20,Kreditspreads,0,,,zu wenige HY-OAS-Daten
+2026-12-20,Marktbreite,0,53.2,"53.2 % von 500 S&P-500-Werten über 200T; A/D-Linie 20T steigend, Index 20T steigend",ok
+2026-12-20,Index-Trend,0,7301.33,"S&P 500 7,301.33 am 2026-12-18, 200T 7,379.41 (-1.1 %), Linie 20T +0.43 %",ok
+2026-12-20,Zykliker vs. Defensive,-1,-2.9,"(XLY·XLI)/(XLP·XLU) 63T -11.6 %, Kupfer/Gold 63T -2.9 % (Kupfer 5.45, Gold 3,678, 2026-12-18)",ok
+2026-12-20,SUMME,-1,,"Regime vorsichtig, Cash-Ziel 30–60 %",unvollständig
