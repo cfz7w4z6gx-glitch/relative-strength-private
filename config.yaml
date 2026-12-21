@@ -28,6 +28,6 @@ EXIT_WAIT_FOR_ENTER: true
 # Ab welchem RS-Perzentil Fundamentaldaten geladen werden
 FUNDAMENTALS_MIN_PERCENTILE: 80
 # Zusätzliche Ticker, die immer geladen werden (z. B. Depot und Watchlist)
-FUNDAMENTALS_EXTRA_TICKERS: [LLY, LH, HUM, GILD, TRV, TGT, PANW, CRWD, CRL, COST, ISRG, C, CEG]
+FUNDAMENTALS_EXTRA_TICKERS: [LLY, REGN, LH, HUM, GILD, TRV, TGT, PANW, CRWD, CRL, COST, ISRG, C, CEG]
 # Pause zwischen den Tickern in Sekunden (gegen Rate-Limits von Yahoo)
 FUNDAMENTALS_PAUSE_SECONDS: 0.4
