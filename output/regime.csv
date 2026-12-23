@@ -1,8 +1,8 @@
 Datum,Indikator,Score,Wert,Detail,Status
-2026-12-22,Fed-Kurs,-1,4.25,"Zielband oben 4.25 %, letzte Änderung +0.25 am 2026-12-10; 6M-T-Bill 4.45 vs. Fed Funds eff. 4.14 (+0.31)",ok
-2026-12-22,Netto-Liquidität,0,5890.0,"5,890 Mrd. USD am 2026-12-16 (13 Wochen +0.44 %, +26 Mrd.)",ok
-2026-12-22,Kreditspreads,-1,3.65,"HY-OAS 3.65 % am 2026-12-18, 200T-Schnitt 2.99, 63T +97 bp, 20T -11 bp",ok
-2026-12-22,Marktbreite,0,54.4,"54.4 % von 500 S&P-500-Werten über 200T; A/D-Linie 20T steigend, Index 20T steigend",ok
-2026-12-22,Index-Trend,0,7349.16,"S&P 500 7,349.16 am 2026-12-21, 200T 7,382.46 (-0.5 %), Linie 20T +0.46 %",ok
-2026-12-22,Zykliker vs. Defensive,-1,-2.0,"(XLY·XLI)/(XLP·XLU) 63T -9.7 %, Kupfer/Gold 63T -2.0 % (Kupfer 5.50, Gold 3,633, 2026-12-21)",ok
-2026-12-22,SUMME,-3,,"Regime defensiv, Cash-Ziel 60–85 %",ok
+2026-12-23,Fed-Kurs,-1,4.25,"Zielband oben 4.25 %, letzte Änderung +0.25 am 2026-12-10; 6M-T-Bill 4.50 vs. Fed Funds eff. 4.14 (+0.36)",ok
+2026-12-23,Netto-Liquidität,0,5890.0,"5,890 Mrd. USD am 2026-12-16 (13 Wochen +0.44 %, +26 Mrd.)",ok
+2026-12-23,Kreditspreads,-1,3.57,"HY-OAS 3.57 % am 2026-12-21, 200T-Schnitt 2.99, 63T +84 bp, 20T -6 bp",ok
+2026-12-23,Marktbreite,0,54.4,"54.4 % von 500 S&P-500-Werten über 200T; A/D-Linie 20T steigend, Index 20T steigend",ok
+2026-12-23,Index-Trend,0,7318.07,"S&P 500 7,318.07 am 2026-12-22, 200T 7,385.07 (-0.9 %), Linie 20T +0.48 %",ok
+2026-12-23,Zykliker vs. Defensive,-1,-3.6,"(XLY·XLI)/(XLP·XLU) 63T -9.7 %, Kupfer/Gold 63T -3.6 % (Kupfer 5.42, Gold 3,636, 2026-12-21)",ok
+2026-12-23,SUMME,-3,,"Regime defensiv, Cash-Ziel 60–85 %",ok
