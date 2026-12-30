@@ -7,8 +7,28 @@ on:
     types: [completed]
 
 jobs:
-  fundamentals:
+  pruefen:                      # nur laufen, wenn der RS-Screener wirklich eine neue Liste geschrieben hat
     if: ${{ github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success' }}
+    runs-on: ubuntu-latest
+    outputs:
+      noetig: ${{ steps.p.outputs.noetig }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - id: p
+        run: |
+          RS=$(git log -1 --format=%ct -- output/rs_stocks.csv)
+          FU=$(git log -1 --format=%ct -- output/rs_fundamentals.csv)
+          N=nein
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ] || [ "${RS:-1}" -gt "${FU:-0}" ]; then N=ja; fi
+          echo "Neuer Lauf nötig: $N"
+          echo "noetig=$N" >> "$GITHUB_OUTPUT"
+
+  fundamentals:
+    needs: pruefen
+    if: ${{ needs.pruefen.outputs.noetig == 'ja' }}
     runs-on: ubuntu-latest
     timeout-minutes: 90
     permissions:
