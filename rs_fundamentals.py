@@ -8,6 +8,8 @@ FUNDAMENTALS_EXTRA_TICKERS und schreibt output/rs_fundamentals.csv mit:
 - Trend: Abstand zu SMA50/SMA200, Steigung der SMA200 über 20 Tage
   (aus data/price_history.json, also ohne zusätzliche Abfragen)
 - Bewertung/Wachstum: Forward-KGV, erwartetes EPS-Wachstum laufendes und nächstes Jahr
+- Umsatz und Gewinn im letzten gemeldeten Quartal gegen das Vorjahresquartal, dazu
+  erwartetes Umsatzwachstum laufendes und nächstes Jahr
 - Revisionen: Änderung der EPS-Schätzung (laufendes und nächstes Jahr) über 30 und
   90 Tage, Zahl der Hoch-/Herabstufungen in 30 Tagen
 
@@ -169,6 +171,12 @@ def warm_up(max_tries=6):
     return False
 
 
+def growth_pct(x):
+    """Yahoo-Wachstum (0.25) in Prozent (25.0), None wenn es fehlt."""
+    ok = isinstance(x, (int, float)) and not isinstance(x, bool) and x == x and abs(x) != float("inf")
+    return round(x * 100, 1) if ok else None
+
+
 def fundamentals(ticker):
     t = yf.Ticker(ticker.replace(".", "-"))
     out = {}
@@ -181,6 +189,9 @@ def fundamentals(ticker):
         fpe = info.get("forwardPE")
         out["ForwardPE"] = round(fpe, 1) if isinstance(fpe, (int, float)) else None
         out["Name"] = info.get("shortName")
+        # letztes gemeldetes Quartal gegen das Vorjahresquartal
+        out["RevGrowthQ_Pct"] = growth_pct(info.get("revenueGrowth"))
+        out["EPSGrowthQ_Pct"] = growth_pct(info.get("earningsGrowth"))
     except Exception as e:  # noqa: BLE001
         status.append(f"info:{type(e).__name__}")
 
@@ -211,6 +222,16 @@ def fundamentals(ticker):
             status.append("keine Schätzungen")
     except Exception as e:  # noqa: BLE001
         status.append(f"estimates:{type(e).__name__}")
+
+    # Umsatzschätzungen stecken in derselben Yahoo-Antwort wie die EPS-Schätzungen: keine zusätzliche Abfrage.
+    # Bewusst nicht in Status vermerkt, damit "ok" seine bisherige Bedeutung behält.
+    try:
+        sales = t.revenue_estimate
+        for period, tag in (("0y", "CY"), ("+1y", "NY")):
+            if sales is not None and period in sales.index:
+                out[f"RevGrowth{tag}_Pct"] = growth_pct(get_ci(sales.loc[period], "growth"))
+    except Exception as e:  # noqa: BLE001
+        print(f"  {ticker}: Umsatzschätzung {type(e).__name__}")
 
     try:
         cal = t.calendar or {}
@@ -285,6 +306,7 @@ def main():
         "EPSRevNY_30d_Pct", "EPSRevNY_90d_Pct", "Up30d", "Down30d", "Analysts",
         "SMA50", "SMA200", "Below50Streak", "Below200Streak", "NextEarnings",
         "FMP_FYCY", "FMP_EPSCY", "FMP_FYNY", "FMP_EPSNY", "FMPvsYahooNY_Pct", "FMPStatus", "Status",
+        "RevGrowthQ_Pct", "EPSGrowthQ_Pct", "RevGrowthCY_Pct", "RevGrowthNY_Pct",
     ]
     df = pd.DataFrame(rows).reindex(columns=cols)
     df.to_csv(OUT_FILE, index=False)
