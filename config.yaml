@@ -26,7 +26,7 @@ EXIT_WAIT_FOR_ENTER: true
 
 # Fundamental-Anreicherung (rs_fundamentals.py -> output/rs_fundamentals.csv)
 # Ab welchem RS-Perzentil Fundamentaldaten geladen werden
-FUNDAMENTALS_MIN_PERCENTILE: 80
+FUNDAMENTALS_MIN_PERCENTILE: 97
 # Zusätzliche Ticker, die immer geladen werden (z. B. Depot und Watchlist)
 FUNDAMENTALS_EXTRA_TICKERS: [LLY, REGN, LH, HUM, GILD, TRV, TGT, PANW, CRWD, CRL, COST, ISRG, C, CEG]
 # Pause zwischen den Tickern in Sekunden (gegen Rate-Limits von Yahoo)

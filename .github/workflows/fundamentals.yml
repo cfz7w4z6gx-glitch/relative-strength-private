@@ -15,7 +15,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: main
+          ref: umsatzdaten-test
           fetch-depth: 0
       - id: p
         run: |
@@ -36,7 +36,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: main
+          ref: umsatzdaten-test
 
       - uses: actions/setup-python@v5
         with:
